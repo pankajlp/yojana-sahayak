@@ -1,0 +1,2536 @@
+{
+ "lgd": 113591,
+ "name": "Karali",
+ "block": "Keredari",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3534,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T04:39:41",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 1594285.0,
+   "received": 815795.0,
+   "spent": 2104120.0,
+   "unspent": 305960.0,
+   "untied": {
+    "received": 326318.0,
+    "spent": 892660.0,
+    "unspent": 30086.0
+   },
+   "tied": {
+    "received": 489477.0,
+    "spent": 1211460.0,
+    "unspent": 275874.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 1458528.0,
+   "received": 1662508.0,
+   "spent": 1526751.0,
+   "unspent": 1594285.0,
+   "untied": {
+    "received": 665004.0,
+    "spent": 394965.0,
+    "unspent": 596428.0
+   },
+   "tied": {
+    "received": 997504.0,
+    "spent": 1131786.0,
+    "unspent": 997857.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 141824446,
+    "plan": "Main Plan",
+    "name": "Cleaning / Repair of over-head tank",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "Cleaning / Repair of over-head tank"
+   },
+   {
+    "id": 141816329,
+    "plan": "Main Plan",
+    "name": "Soil and Minor irrigation water manangement and watershed development works like construction of gully plugs, check dams, stop dams etc",
+    "status": "not_started",
+    "cost": 57830,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me kalikaran road se ramesh singh ke ghar tak pcc raod"
+   },
+   {
+    "id": 141817364,
+    "plan": "Main Plan",
+    "name": "Soil and Minor irrigation water manangement and watershed development works like construction of gully plugs, check dams, stop dams etc",
+    "status": "not_started",
+    "cost": 105480,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me subodh ram ke ghar se prakash ram ke ghar tak pcc road"
+   },
+   {
+    "id": 141818180,
+    "plan": "Main Plan",
+    "name": "Soil and Minor irrigation water manangement and watershed development works like construction of gully plugs, check dams, stop dams etc",
+    "status": "not_started",
+    "cost": 136000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali mandap talab me chhath ghat ka nirman"
+   },
+   {
+    "id": 141823538,
+    "plan": "Main Plan",
+    "name": "Construction of community washing & bathing complex",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "Construction of community washing & bathing complex"
+   },
+   {
+    "id": 141823818,
+    "plan": "Main Plan",
+    "name": "Creation/Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "Creation/Construction of Recharge Pits/Rainwater Harvesting"
+   },
+   {
+    "id": 141824116,
+    "plan": "Main Plan",
+    "name": "Construction of community washing & bathing complex",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "Construction of community washing & bathing complex"
+   },
+   {
+    "id": 138894722,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 138896314,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 138896856,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 140771480,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 210000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me prathmik vidyalay ke samne jalminar nirman"
+   },
+   {
+    "id": 140773755,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 210000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me devi mandap ke samne jalminar nirman"
+   },
+   {
+    "id": 140779212,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 210000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me chameli devi ke ghar ke samne jalminar nirman"
+   },
+   {
+    "id": 140786308,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 99830,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "Gram ghutu me nayka mahuwa se bis feet kup tak nali nirman"
+   },
+   {
+    "id": 140794416,
+    "plan": "Main Plan",
+    "name": "Construction of community soak pits for Grey Water Management",
+    "status": "not_started",
+    "cost": 134900,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram panchayat karali me sokta nirman"
+   },
+   {
+    "id": 138735095,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "DDUGKY"
+   },
+   {
+    "id": 138734208,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140800118,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 101000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "Gram kemo me radha krishna mandir se neha pandey ke ghar tak nali nirman"
+   },
+   {
+    "id": 140854528,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me purni aahar ke dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140858865,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me bauliya triveniya me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140861004,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "Gram kemo me pandey shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140862500,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "Gram kemo me bhuiyan shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140863981,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "Gram kemo me thakur shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140866273,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "Gram ghutu me kumhariya nadi shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140869591,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "Gram joko me gandhoniya nadi shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 140886264,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 70000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali middle school ke prangan me hand wash unit"
+   },
+   {
+    "id": 140889263,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 35000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "Gram joko me jalil miyan ke khet me kup marramti karya"
+   },
+   {
+    "id": 140891459,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Wage/ Honorarium/ Remuneration to Staff"
+   },
+   {
+    "id": 141605498,
+    "plan": "Main Plan",
+    "name": "Construction of community soak pits for Grey Water Management",
+    "status": "not_started",
+    "cost": 33100,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "Gram ghutu me sokta nirman"
+   },
+   {
+    "id": 138882957,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 138885435,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups"
+   },
+   {
+    "id": 138886720,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 138888035,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 138889592,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 138890596,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 138891653,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 138892929,
+    "plan": "Main Plan",
+    "name": "Oranizing Training of Mid Wives on safe & institutional delivery",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oranizing Training of Mid Wives on safe & institutional delivery"
+   },
+   {
+    "id": 138893893,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 138895715,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 138897277,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 138901637,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 138902519,
+    "plan": "Main Plan",
+    "name": "Identify and facilitate housholds public offices, CBOs for electric connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Identify and facilitate housholds, public offices, CBOs for electric connection"
+   },
+   {
+    "id": 138903718,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 138904193,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 138904719,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 138905346,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 140856833,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me maharjarva me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 141552739,
+    "plan": "Main Plan",
+    "name": "Construction works relating to revival of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank/well",
+    "status": "not_started",
+    "cost": 34000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "Gram karali me pawan kumar ke ghar ke pas kunwa marammti"
+   },
+   {
+    "id": 141565876,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141569071,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141574576,
+    "plan": "Main Plan",
+    "name": "Facilitate access to housing related benefits for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to housing related beenfits for eligible households"
+   },
+   {
+    "id": 141583204,
+    "plan": "Main Plan",
+    "name": "Awareness Program/Campaign - Health Nutrion & Hygiene  practices",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Program/Campaign - Health, Nutrion & Hygiene practices"
+   },
+   {
+    "id": 141586255,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for farm forstry and tree plantation activities based on demand",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for farm forstry and tree plantation activities based on demand"
+   },
+   {
+    "id": 141591275,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 141593223,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 141596275,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141607520,
+    "plan": "Main Plan",
+    "name": "Hand Pump Rebore",
+    "status": "not_started",
+    "cost": 250,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Hand Pump Rebore"
+   },
+   {
+    "id": 140868102,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "Gram joko me lendhiya nadi shamshan ghat me dah sanskar hetu chabutra evan engle ka nirman"
+   },
+   {
+    "id": 141567581,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 141572014,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141577931,
+    "plan": "Main Plan",
+    "name": "Create awareness on volunteering and community support initiatices including animal welfare activities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Create awareness on volunteering and community support initiatices, including animal welfare activities"
+   },
+   {
+    "id": 141588079,
+    "plan": "Main Plan",
+    "name": "Awareness on Discrimination against SC/ST/PVTG/religious minority communities (Social exclusion)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness on Discrimination against SC/ST/PVTG/religious minority communities (Social exclusion)"
+   },
+   {
+    "id": 141589970,
+    "plan": "Main Plan",
+    "name": "Organize awareness program/ IEC Campaign on women welfare/ development schemes/program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organize awareness program/ IEC Campaign on women welfare/ development schemes/program"
+   },
+   {
+    "id": 141592267,
+    "plan": "Main Plan",
+    "name": "Organize awareness program/ IEC Campaign on women welfare/ development schemes/program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organize awareness program/ IEC Campaign on women welfare/ development schemes/program"
+   },
+   {
+    "id": 141594446,
+    "plan": "Main Plan",
+    "name": "Awareness Program/ Rallies/ Campaign on importance of education/ vocational / technical education",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Program/ Rallies/ Campaign on importance of education/ vocational / technical education"
+   },
+   {
+    "id": 141608122,
+    "plan": "Main Plan",
+    "name": "Construction of Market/ haat bazaar",
+    "status": "not_started",
+    "cost": 750,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Karali (368773)",
+    "description": "Construction of Market/ haat bazaar"
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 121924534,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me munita devi ke jameen me kunwa marammati"
+   },
+   {
+    "id": 121995721,
+    "plan": "Main Plan",
+    "name": "Green Fencing and Plantation",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "green fencing and plantation"
+   },
+   {
+    "id": 121878739,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me ramsewak ram ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121925323,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me nirmal ram ke jameen me kunwa marammati"
+   },
+   {
+    "id": 121925496,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola nawadih me anil singh ke jameen me kunwa marammati"
+   },
+   {
+    "id": 121202342,
+    "plan": "Main Plan",
+    "name": "Access to Maternal Benefits",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 121919588,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me dhirju bhuiyan ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121919914,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me suganti devi ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121920162,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me umesh ram ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121921701,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo tola lakrahi me kanchan devi ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121923999,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me vijay bhuiyan ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121924242,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me amul verma ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121929405,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 75000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me guhi aaharme sidhi nirman"
+   },
+   {
+    "id": 121929689,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me devi mandap talab ke pas sidhi nirman"
+   },
+   {
+    "id": 121942512,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me soakta nirman"
+   },
+   {
+    "id": 121993194,
+    "plan": "Main Plan",
+    "name": "Installation of Street Lights",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "installation of street light"
+   },
+   {
+    "id": 121995372,
+    "plan": "Main Plan",
+    "name": "Green Fencing and Plantation",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "green fencing and plantation"
+   },
+   {
+    "id": 122010467,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me pappu kumar pandey ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 122030127,
+    "plan": "Main Plan",
+    "name": "Electric connection",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Karali (368773)",
+    "description": "electric connection"
+   },
+   {
+    "id": 122030348,
+    "plan": "Main Plan",
+    "name": "Establishment Hygienic Kitchen facilities and Sheds",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Education Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "establishment hygienic kitchen sheds"
+   },
+   {
+    "id": 122030568,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "construction of paver block"
+   },
+   {
+    "id": 122030698,
+    "plan": "Main Plan",
+    "name": "Construction of Toilets",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "construction of toilets"
+   },
+   {
+    "id": 122031009,
+    "plan": "Main Plan",
+    "name": "Maintenance of Street Lights",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "maintenance of street light"
+   },
+   {
+    "id": 122032078,
+    "plan": "Main Plan",
+    "name": "Pipeline connection for water supply",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "pipeline nection"
+   },
+   {
+    "id": 122032237,
+    "plan": "Main Plan",
+    "name": "Hand washing units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Toilet",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "hand washing units"
+   },
+   {
+    "id": 122041316,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for welfare pensions under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Pansions scheme"
+   },
+   {
+    "id": 121201723,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for welfare pensions under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "state awerness"
+   },
+   {
+    "id": 121195974,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121201849,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "house"
+   },
+   {
+    "id": 121196440,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Lack of safe fuel and firewood (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121196783,
+    "plan": "Main Plan",
+    "name": "Household Sanitation - Construction of IHHL for eligible HHs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121191659,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "electric"
+   },
+   {
+    "id": 121194186,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for UJJWALA Gas connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gas connection"
+   },
+   {
+    "id": 121194614,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121195151,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 121195328,
+    "plan": "Main Plan",
+    "name": "Training of Mid-wives (MW) on safe delivery",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 121195631,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "health card"
+   },
+   {
+    "id": 121201369,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121195716,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121201545,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121191334,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill dev"
+   },
+   {
+    "id": 121191335,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill dev"
+   },
+   {
+    "id": 121193688,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "manrega"
+   },
+   {
+    "id": 121195254,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of health card/ health insurance",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "insurance"
+   },
+   {
+    "id": 121195801,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "mid day mil"
+   },
+   {
+    "id": 121196106,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121196953,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Fair Price Shop (PDS Shop)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "pds shop in gp"
+   },
+   {
+    "id": 121201107,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "water"
+   },
+   {
+    "id": 121592115,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "Gram ghutu me arjun mahto ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121609390,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me suddhinath mahto ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121609563,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me arjun ram ke pas soakta nirman"
+   },
+   {
+    "id": 121609679,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me upendra ram ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121609798,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me Anganbadi bhawan ke pas soakta nirman"
+   },
+   {
+    "id": 121878623,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me jitendra verma ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121879963,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me deva mahto ke jameen me kunwa ke pas soakta nirman"
+   },
+   {
+    "id": 121878905,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko ,me pachal saw ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121880150,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me rameshwar thakur ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121879048,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me narayan tiwari ke pas soakta nirman"
+   },
+   {
+    "id": 121880298,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me arjun thakur ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121879379,
+    "plan": "Main Plan",
+    "name": "Hand washing units",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me devi mandap ke pas handwash nirman"
+   },
+   {
+    "id": 121879573,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me ganesh mahto ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121879760,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me suraj mahto ke ghar kunwa samip soakta nirman"
+   },
+   {
+    "id": 121923758,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me vijali saw ke khet me kunwa marammati"
+   },
+   {
+    "id": 121928461,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me pipal ped ke pas dashkarma shed nirman"
+   },
+   {
+    "id": 121922130,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me shaurya pandey ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121922358,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemoo me sanjay thakur ke ghar pas kunwa marammati"
+   },
+   {
+    "id": 121920381,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me aashish tiwari ke ghar ke samne soakta nirman"
+   },
+   {
+    "id": 121922543,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me sarita devi ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121920619,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me dineshwar ram ke ghar ke samne soakta nirman"
+   },
+   {
+    "id": 121925789,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me ajay kumar ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121927998,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola nawadih me bhutaha aam ke pas dashkarma shed nirman"
+   },
+   {
+    "id": 121927227,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali mandap talab me sidhi nirman"
+   },
+   {
+    "id": 121924708,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me bhanu pratap ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121921224,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me ravi tiwari ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121923049,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me baijnath saw ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121923205,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "gram ghutu me nirmal mahto ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121919339,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me akash bharti ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 121921496,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me vimal mishra ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121924947,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me indar ram ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121923407,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 40000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me lato rana ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121923579,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me hadish minya ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121925163,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me rajendra ram ke jameen me kunwa maramati"
+   },
+   {
+    "id": 121921897,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo tola srinagar me kameshwar pandey ke ghar ke pas kunwa marammati"
+   },
+   {
+    "id": 121930236,
+    "plan": "Main Plan",
+    "name": "Construction of Retaining Walls/ Fencing Work",
+    "status": "not_started",
+    "cost": 60000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me veer sthan me chardiwari nirman karya"
+   },
+   {
+    "id": 121942336,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me sokta nirman"
+   },
+   {
+    "id": 121931466,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela me pyali mishra ke ghar ke pas chabutara nirman"
+   },
+   {
+    "id": 121928821,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko shiv mandir ke pas kalikaran road se shivmandir tak pcc path nirman"
+   },
+   {
+    "id": 121930999,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 70000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali tola bela memunshi ram ke ghar se nirmal ram ke ghar tak inta soiling and pcc path nirman"
+   },
+   {
+    "id": 121982539,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "bharatnet wifi facility Internet and telephone"
+   },
+   {
+    "id": 121983485,
+    "plan": "Main Plan",
+    "name": "Construction/ Establishment of Libraray (Books Journals and Periodicals)/ Installation Audio Visual aid",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "construction"
+   },
+   {
+    "id": 121984172,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "construction"
+   },
+   {
+    "id": 121992840,
+    "plan": "Main Plan",
+    "name": "Construction of RAMPS",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "construction of ramps"
+   },
+   {
+    "id": 121993686,
+    "plan": "Main Plan",
+    "name": "Maintenance of Street Lights",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "maintenance of street light"
+   },
+   {
+    "id": 122000873,
+    "plan": "Main Plan",
+    "name": "Green Fencing and Plantation",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "green fencing and plantation"
+   },
+   {
+    "id": 121992542,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "construction/maintenance/upgradation"
+   },
+   {
+    "id": 121994506,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "disposal of waste products"
+   },
+   {
+    "id": 122011314,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me sanjay kumar pandey ke jameen me kunwa marammati"
+   },
+   {
+    "id": 122031904,
+    "plan": "Main Plan",
+    "name": "Sanitary Pad vending machines & incinerators",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Toilet",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Ghutu (368771)",
+    "description": "sanitary paid"
+   },
+   {
+    "id": 122031302,
+    "plan": "Main Plan",
+    "name": "Construction of overhead Tank",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Joka (368770)",
+    "description": "construction of overhead tank"
+   },
+   {
+    "id": 122031624,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Kemo (368772)",
+    "description": "drinking water facilities"
+   },
+   {
+    "id": 122079656,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me drainage construction"
+   },
+   {
+    "id": 122086026,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "mohan thakur ke ghar ke pass kunwa samip sanghar"
+   },
+   {
+    "id": 122041232,
+    "plan": "Main Plan",
+    "name": "Use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Anilmal waste for composting manuring"
+   },
+   {
+    "id": 122076600,
+    "plan": "Main Plan",
+    "name": "Creation of drainage channel for management of grey water",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me gulab bhuiyan ke ghar se tiju bhuiyan ke ghar tak nali nirman"
+   },
+   {
+    "id": 122082755,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 30000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me panchayat bhawan me toilets maramati"
+   },
+   {
+    "id": 122089549,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 500,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Karali (368773)",
+    "description": "bharat net wifi facility/internet"
+   },
+   {
+    "id": 121880596,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "ongoing",
+    "cost": 55000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo tola lakrahi me sita bhuiyan ke ghar se patal dona shed tak nali nirman"
+   },
+   {
+    "id": 127429723,
+    "plan": "Supplementary Plan",
+    "name": "Construction of roads",
+    "status": "ongoing",
+    "cost": 90000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me kalikaran road se satyanarayan ke ghar tak pcc path nirman"
+   },
+   {
+    "id": 121880445,
+    "plan": "Supplementary Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me rita devi ke ghar ke pas soakta nirman"
+   },
+   {
+    "id": 128526136,
+    "plan": "Supplementary Plan",
+    "name": "Preparation of accounts auditing expenses, etc.",
+    "status": "not_started",
+    "cost": 15000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "gram panchyaat karali ke audit fee ka bhugtan"
+   },
+   {
+    "id": 128526232,
+    "plan": "Supplementary Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Kemo (368772)",
+    "description": "gram kemo me jitendra pandey ke ghar se mukhya path tak nali nirman"
+   },
+   {
+    "id": 128526267,
+    "plan": "Supplementary Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 35000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali me mina devi ke zamin me kup marammati"
+   },
+   {
+    "id": 128526340,
+    "plan": "Supplementary Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Karali (368773)",
+    "description": "drain repair dummy scchemes"
+   },
+   {
+    "id": 128526435,
+    "plan": "Supplementary Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "dummy schemes under"
+   },
+   {
+    "id": 128525748,
+    "plan": "Supplementary Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "GRAM KARALI JAY KUMAR PANDEY KA KUP Mrammati"
+   },
+   {
+    "id": 128525773,
+    "plan": "Supplementary Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "gram joko me jhaman saw ke ghar ke pas kup marammati"
+   },
+   {
+    "id": 128525728,
+    "plan": "Supplementary Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 125000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "GRAM JOKO TAND PAR RADHA BHUIYA KE GHAR KE PS JALMINAR ADHISTHAPAN"
+   },
+   {
+    "id": 128525718,
+    "plan": "Supplementary Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 125000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Joka (368770)",
+    "description": "GRAM JOKO TIIKLI BAGI ME JALMINAR ADHISTHAPAN"
+   },
+   {
+    "id": 128526076,
+    "plan": "Supplementary Plan",
+    "name": "Installation of Biometric/ IRIS/ Webcam/CCTV",
+    "status": "ongoing",
+    "cost": 85000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Karali (368773)",
+    "description": "gram karali samudayik bhawan me inverter cctv etc ka installation"
+   }
+  ]
+ }
+}

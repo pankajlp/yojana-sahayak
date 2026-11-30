@@ -1,0 +1,2050 @@
+{
+ "lgd": 113881,
+ "name": "Birsodih",
+ "block": "Chandwara",
+ "district": "Koderma",
+ "districtCode": 293,
+ "blockCode": 3544,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T05:15:06",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 1935425.0,
+   "received": 986347.0,
+   "spent": 1769126.0,
+   "unspent": 1152646.0,
+   "untied": {
+    "received": 394539.0,
+    "spent": 910132.0,
+    "unspent": 207510.0
+   },
+   "tied": {
+    "received": 591808.0,
+    "spent": 858994.0,
+    "unspent": 945136.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 1377578.0,
+   "received": 2010064.0,
+   "spent": 1452217.0,
+   "unspent": 1935425.0,
+   "untied": {
+    "received": 804026.0,
+    "spent": 402793.0,
+    "unspent": 723103.0
+   },
+   "tied": {
+    "received": 1206038.0,
+    "spent": 1049424.0,
+    "unspent": 1212322.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 140403600,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 49000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Garagadgi (350057)",
+    "description": "garagadgi school me toilet marmati"
+   },
+   {
+    "id": 137888931,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Facilitation provision of skill development training"
+   },
+   {
+    "id": 140678827,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "gram chamgudokhurd me water se samandhit yojan ka nirman"
+   },
+   {
+    "id": 137891422,
+    "plan": "Main Plan",
+    "name": "Establishment of Agricultural produce procurement unit at local level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Establishment of Agricultural produce procurement unit at local level"
+   },
+   {
+    "id": 137892095,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 140688691,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chamgudokalan (350087)",
+    "description": "gram chamgudokala me water se samandhit yojna"
+   },
+   {
+    "id": 140480599,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 138435801,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups"
+   },
+   {
+    "id": 138442128,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 138442955,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 138443649,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 138448978,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 500,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 140448278,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birsodih (349874) Harli (350061)",
+    "description": "gram harli or birsodih me streetlights ka adhithapan"
+   },
+   {
+    "id": 141009853,
+    "plan": "Main Plan",
+    "name": "Solar Roof Top Plant",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Plant & Machinery",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "Solar Roof Top Plant"
+   },
+   {
+    "id": 141016527,
+    "plan": "Main Plan",
+    "name": "Awareness generation to avoid purchasing products/ souvenirs made from skin tuskers and fur of wild",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness generation to avoid purchasing products/ souvenirs made from skin, tuskers and fur of wild"
+   },
+   {
+    "id": 141015833,
+    "plan": "Main Plan",
+    "name": "Awareness generation for use of natural products in daily life",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness generation for use of natural products in daily life"
+   },
+   {
+    "id": 141016182,
+    "plan": "Main Plan",
+    "name": "Awareness generation about effects of stubble burning on pollution",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness generation about effects of stubble burning on pollution"
+   },
+   {
+    "id": 141016871,
+    "plan": "Main Plan",
+    "name": "Awareness generation to feed unused and uncooked vegetables leftovers to cattle",
+    "status": "not_started",
+    "cost": 3,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness generation to feed unused and uncooked vegetables leftovers to cattle"
+   },
+   {
+    "id": 141017158,
+    "plan": "Main Plan",
+    "name": "Awareness generation on use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness generation on use of agriculture residue, animal waste for composting, manuring and mulching"
+   },
+   {
+    "id": 141017492,
+    "plan": "Main Plan",
+    "name": "Awareness generation on use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness generation on use of agriculture residue, animal waste for composting, manuring and mulching"
+   },
+   {
+    "id": 144826464,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 144826633,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 144829631,
+    "plan": "Main Plan",
+    "name": "Maintenance of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Maintenance of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank"
+   },
+   {
+    "id": 137889365,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 137890444,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 137893832,
+    "plan": "Main Plan",
+    "name": "Support to block/district level federation-to provide marketing support providing space in complex prepared by BP/DP, packaging and branding etc",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support to block/district level federation-to provide marketing support, providing space in complex prepared by BP/DP, packaging and branding etc"
+   },
+   {
+    "id": 138438681,
+    "plan": "Main Plan",
+    "name": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia"
+   },
+   {
+    "id": 138439784,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 138445444,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 138448342,
+    "plan": "Main Plan",
+    "name": "Identify and facilitate housholds public offices, CBOs for electric connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Identify and facilitate housholds, public offices, CBOs for electric connection"
+   },
+   {
+    "id": 138450923,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 700,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 138451871,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 236,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 140400735,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 60000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Charkipahri (350055)",
+    "description": "charkipahari school me toilet marmati"
+   },
+   {
+    "id": 140430918,
+    "plan": "Main Plan",
+    "name": "Construction of Gym Youth Club, culture centres/Public Park, Playground",
+    "status": "not_started",
+    "cost": 124000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "gram birsodih me open gya ka adhisthapan"
+   },
+   {
+    "id": 140446437,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chamgudokalan (350087) Garagadgi (350057) Jamkati (350085)",
+    "description": "gram chamgudokala jamkati or garagadgi me streetlight ka adhithapan"
+   },
+   {
+    "id": 140450670,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "fc je ka manday awam audit fee ka bhugtan"
+   },
+   {
+    "id": 140480188,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 140481136,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 140481978,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 140483972,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 140484389,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 140484971,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 140485380,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 140485759,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 140487261,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 140682566,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Jamkati (350085)",
+    "description": "gram jamkati me water se samandhit yojna"
+   },
+   {
+    "id": 140683783,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Jamkati (350085)",
+    "description": "gram jamkati paswan tola me water se samandhit yojna"
+   },
+   {
+    "id": 140690411,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Harli (350061)",
+    "description": "gram harli me water se samandhit yojna"
+   },
+   {
+    "id": 140695079,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "gram birsodih me water se samandhit yojna"
+   },
+   {
+    "id": 140704121,
+    "plan": "Main Plan",
+    "name": "Construction of Gym Youth Club, culture centres/Public Park, Playground",
+    "status": "not_started",
+    "cost": 130000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "gram chamgudokhurd me open gym ka adhisthapan"
+   },
+   {
+    "id": 140921756,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 72000,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "gram chamgudokhurd or charkipahari me streetlight ka adhisthapan"
+   },
+   {
+    "id": 140933152,
+    "plan": "Main Plan",
+    "name": "Awareness generation for development of Nature-Positive Self-Reliant Villages",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation for development of Nature-Positive Self-Reliant Villages"
+   },
+   {
+    "id": 140942399,
+    "plan": "Main Plan",
+    "name": "Awareness generation about effects of stubble burning on pollution",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation about effects of stubble burning on pollution"
+   },
+   {
+    "id": 140942874,
+    "plan": "Main Plan",
+    "name": "Awareness generation for use of natural products in daily life",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation for use of natural products in daily life"
+   },
+   {
+    "id": 140943356,
+    "plan": "Main Plan",
+    "name": "Awareness generation on use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation on use of agriculture residue, animal waste for composting, manuring and mulching"
+   },
+   {
+    "id": 140948170,
+    "plan": "Main Plan",
+    "name": "Bio-Fertilizer Purchase/Distribution",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Bio-Fertilizer Purchase/Distribution"
+   },
+   {
+    "id": 141008047,
+    "plan": "Main Plan",
+    "name": "Awareness generation on deforestation human wildlife conflict",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness generation on deforestation, human wildlife conflict"
+   },
+   {
+    "id": 141008467,
+    "plan": "Main Plan",
+    "name": "Awarness generation for use of smart switches for appliances which are used frequently",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awarness generation for use of smart switches for appliances which are used frequently"
+   },
+   {
+    "id": 141515781,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 95000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chamgudokalan (350087)",
+    "description": "chamgudokala me samudayik bhawan ka marmati"
+   },
+   {
+    "id": 141539427,
+    "plan": "Main Plan",
+    "name": "Agroforestry/Crop Diversification/ Mulching/ Direct Seeded Rice (DSR)/Poly House/Net House/Shednet/Happy Seeder/Hydrogel/Land Leveling",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "House"
+   },
+   {
+    "id": 141540806,
+    "plan": "Main Plan",
+    "name": "Awareness creation on behavioural issues under LIFE Mission",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness creation on behavioural issues under LIFE Mission"
+   },
+   {
+    "id": 141549928,
+    "plan": "Main Plan",
+    "name": "Awareness creation on behavioural issues under LIFE Mission",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness creation on behavioural issues under LIFE Mission"
+   },
+   {
+    "id": 141554187,
+    "plan": "Main Plan",
+    "name": "Creation of compost pits for individual households",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Tetarchak (350088)",
+    "description": "Creation of compost pits for individual households"
+   },
+   {
+    "id": 144826520,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 144827257,
+    "plan": "Main Plan",
+    "name": "Awareness generation on 4Rs (RefuseReduce,Reuse,Recycle) of Plastic Waste Management",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation on 4Rs (Refuse,Reduce,Reuse,Recycle) of Plastic Waste Management"
+   },
+   {
+    "id": 144827701,
+    "plan": "Main Plan",
+    "name": "Organizing Skill Training Program for Women & Adolescent Girls",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Skill Training Program for Women & Adolescent Girls"
+   },
+   {
+    "id": 144827955,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 144828229,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 144828372,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 144829103,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 144829398,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 144829761,
+    "plan": "Main Plan",
+    "name": "Facilitate asset construction demand",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Facilitate asset construction demand"
+   },
+   {
+    "id": 144830812,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 140402417,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 49000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chamgudokalan (350087)",
+    "description": "chamgudokala school me toilet marmati"
+   },
+   {
+    "id": 140406756,
+    "plan": "Main Plan",
+    "name": "Construction of community soak pits for Grey Water Management",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "sabhi school me rain water harvesting ka narman"
+   },
+   {
+    "id": 140410547,
+    "plan": "Main Plan",
+    "name": "Construction of community level large Grey Water Management systems like DEWATS Phytorids etc.",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "sabhi aganbadi me rain water harvesting nirman."
+   },
+   {
+    "id": 140423063,
+    "plan": "Main Plan",
+    "name": "Construction of community level large Grey Water Management systems like DEWATS Phytorids etc.",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "panchayat birsodih me thos or kachra parbandhan ke liye out sors karmi ki bhgtan"
+   },
+   {
+    "id": 141421936,
+    "plan": "Main Plan",
+    "name": "Roads culverts, bridges, ferries, waterways, and other means of communicationide Plantation/ Social forestry/ Social forestry in grazing land",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "chamgudokala me chhath ghat ka nirman"
+   },
+   {
+    "id": 141425845,
+    "plan": "Main Plan",
+    "name": "Roads culverts, bridges, ferries, waterways, and other means of communicationide Plantation/ Social forestry/ Social forestry in grazing land",
+    "status": "not_started",
+    "cost": 105000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "gram harli me sandhwahya tilha paas chabutra nirman"
+   },
+   {
+    "id": 138447376,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 200,
+    "category": "Household Sanitation",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 141010855,
+    "plan": "Main Plan",
+    "name": "Awareness generation on use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness generation on use of agriculture residue, animal waste for composting, manuring and mulching"
+   },
+   {
+    "id": 141424524,
+    "plan": "Main Plan",
+    "name": "Roads culverts, bridges, ferries, waterways, and other means of communicationide Plantation/ Social forestry/ Social forestry in grazing land",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "gram chamgudokala me simra nadi checkdam maromati"
+   },
+   {
+    "id": 140399710,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "panchayat birsodih antargat sabhi aganbadi me toilets marmati"
+   },
+   {
+    "id": 141532821,
+    "plan": "Main Plan",
+    "name": "Roads culverts, bridges, ferries, waterways, and other means of communicationide Plantation/ Social forestry/ Social forestry in grazing land",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "gram birsodih me mahto talab ke pas sidhinuma nirman"
+   },
+   {
+    "id": 140934016,
+    "plan": "Main Plan",
+    "name": "Awareness generation about effects of stubble burning on pollution",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation about effects of stubble burning on pollution"
+   },
+   {
+    "id": 140931164,
+    "plan": "Main Plan",
+    "name": "Awareness creation on behavioural issues under LIFE Mission",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness creation on behavioural issues under LIFE Mission"
+   },
+   {
+    "id": 140940509,
+    "plan": "Main Plan",
+    "name": "Agroforestry/Crop Diversification/ Mulching/ Direct Seeded Rice (DSR)/Poly House/Net House/Shednet/Happy Seeder/Hydrogel/Land Leveling",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agroforestry/Crop Diversification/ Mulching/ Direct Seeded Rice (DSR)/Poly House/Net House/Shednet/Happy Seeder/Hydrogel/Land Leveling"
+   },
+   {
+    "id": 140941582,
+    "plan": "Main Plan",
+    "name": "Awarness generation for use of smart switches for appliances which are used frequently",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awarness generation for use of smart switches for appliances which are used frequently"
+   },
+   {
+    "id": 140479583,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "skill development"
+   },
+   {
+    "id": 140481568,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 140482569,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 140483414,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 137893321,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser organic manure Vermi compost etc"
+   },
+   {
+    "id": 141010357,
+    "plan": "Main Plan",
+    "name": "Awareness generation to feed unused and uncooked vegetables leftovers to cattle",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Awareness generation to feed unused and uncooked vegetables leftovers to cattle"
+   },
+   {
+    "id": 141547972,
+    "plan": "Main Plan",
+    "name": "Agroforestry/Crop Diversification/ Mulching/ Direct Seeded Rice (DSR)/Poly House/Net House/Shednet/Happy Seeder/Hydrogel/Land Leveling",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agroforestry/Crop Diversification/ Mulching/ Direct Seeded Rice (DSR)/Poly House/Net House/Shednet/Happy Seeder/Hydrogel/Land Leveling"
+   },
+   {
+    "id": 141548487,
+    "plan": "Main Plan",
+    "name": "Plantation of medicinal and fruit bearing trees",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Plantation of medicinal and fruit bearing trees"
+   },
+   {
+    "id": 141008983,
+    "plan": "Main Plan",
+    "name": "Awareness creation on behavioural issues under LIFE Mission",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Awareness creation on behavioural issues under LIFE Mission"
+   },
+   {
+    "id": 141009361,
+    "plan": "Main Plan",
+    "name": "Plantation of medicinal and fruit bearing trees",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Plantation of medicinal and fruit bearing trees"
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 121797325,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Gym Youth Club, Child friendly Park etc.",
+    "status": "ongoing",
+    "cost": 140000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "birsodih panchayat me RCC Banch ka adhisthapan"
+   },
+   {
+    "id": 120778766,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "demand for health card"
+   },
+   {
+    "id": 120775765,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "drinking water facilities"
+   },
+   {
+    "id": 120777983,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Burning of stuble / crop residue (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "burning of stuble"
+   },
+   {
+    "id": 120785196,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Playground (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "playground"
+   },
+   {
+    "id": 120786596,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for welfare pensions under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "demanda for welfare pension"
+   },
+   {
+    "id": 120787233,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "demands for rural houseing under state specific scheme"
+   },
+   {
+    "id": 120788021,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Fair Price Shop (PDS Shop)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "fair price shop"
+   },
+   {
+    "id": 120795905,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Street light",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "STREET LIGHT"
+   },
+   {
+    "id": 120801475,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Goods- Baby feeding rooms in public spaces",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "baby feeding rooms in puvlic soaces"
+   },
+   {
+    "id": 120802237,
+    "plan": "Main Plan",
+    "name": "VPRP: Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "farmer welfare"
+   },
+   {
+    "id": 120802418,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for UJJWALA Gas connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "ujjwala gas connection"
+   },
+   {
+    "id": 120795001,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Roads (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "ROAD NIRMAN"
+   },
+   {
+    "id": 120816777,
+    "plan": "Main Plan",
+    "name": "Access to Maternal Benefits",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "access to maternal benefits"
+   },
+   {
+    "id": 120818315,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "weighing machine distribution in awc"
+   },
+   {
+    "id": 120818456,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Lack of safe fuel and firewood (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "lack of safe fuil and firewood"
+   },
+   {
+    "id": 120818693,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awarencess campaign on services of ICDS"
+   },
+   {
+    "id": 120818824,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "school furniture"
+   },
+   {
+    "id": 120819106,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "agri bound under mnrega"
+   },
+   {
+    "id": 120816355,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "saubhagya electricity connection"
+   },
+   {
+    "id": 120817419,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill development training"
+   },
+   {
+    "id": 120817824,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "school school out"
+   },
+   {
+    "id": 120817977,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "drinking water facilies"
+   },
+   {
+    "id": 120818150,
+    "plan": "Main Plan",
+    "name": "Training of Mid-wives (MW) on safe delivery",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "trainingof mid-wives on sefe delivery"
+   },
+   {
+    "id": 120818965,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "facilitation/common centres for producer group"
+   },
+   {
+    "id": 120890679,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Jamkati (350085)",
+    "description": "jamkatti me REO road se dwarik pandit ghar tak PCC road nirman"
+   },
+   {
+    "id": 120964586,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of health card/ health insurance",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "health insurance"
+   },
+   {
+    "id": 121150149,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Harli (350061)",
+    "description": "gram harli me birendra yadav ghar se ukha devi ghar tak paver block road ka nirman"
+   },
+   {
+    "id": 121200252,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 26000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "15th fc JE ka manday awam audit fee ka bhugtan"
+   },
+   {
+    "id": 121393117,
+    "plan": "Main Plan",
+    "name": "Awareness creation for self employment schemes in GP through Career Counselling Camps",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "trainingand education"
+   },
+   {
+    "id": 121399553,
+    "plan": "Main Plan",
+    "name": "IEC / awareness campaign on social protection schemes / other beneficiary oriented schemes",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "awareness program"
+   },
+   {
+    "id": 121393626,
+    "plan": "Main Plan",
+    "name": "Awarness creation on FPO/ Creation of FPO / Providing support to FPO/ Mobilizing Farmers to be part of FPOs",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "program"
+   },
+   {
+    "id": 121393852,
+    "plan": "Main Plan",
+    "name": "Awarness creation on behavioural issues under LiFE Mission",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "technical training and program"
+   },
+   {
+    "id": 121394185,
+    "plan": "Main Plan",
+    "name": "Creation of SHGs in GPs",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "creation of SHG In GP"
+   },
+   {
+    "id": 121399223,
+    "plan": "Main Plan",
+    "name": "Cultivation of organic products and providing marketing support",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "producted and providing"
+   },
+   {
+    "id": 121394346,
+    "plan": "Main Plan",
+    "name": "Benefits to PDS beneficiaries",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "pds beneficiariies"
+   },
+   {
+    "id": 121394803,
+    "plan": "Main Plan",
+    "name": "Creation of SHGs in GPs/ Providing support to SHGs",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "providing support to SHGs"
+   },
+   {
+    "id": 121400257,
+    "plan": "Main Plan",
+    "name": "Incentivizing farmers through fair value of their produce",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "farmers"
+   },
+   {
+    "id": 121400957,
+    "plan": "Main Plan",
+    "name": "Support for Production and Marketing Packaged Nutritious Food products",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "support production"
+   },
+   {
+    "id": 121394530,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of social protection schemes and other beneficiary oriented schemes",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "camp for inclusion"
+   },
+   {
+    "id": 121428681,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Gym Youth Club, Child friendly Park etc.",
+    "status": "ongoing",
+    "cost": 250000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Chamgudokalan (350087)",
+    "description": "gram chamgudokala me shiv mandir ke pass open gym ka abhisshthapan"
+   },
+   {
+    "id": 121476147,
+    "plan": "Main Plan",
+    "name": "Technical & administrative expenses",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "prashashnik kharach"
+   },
+   {
+    "id": 121511342,
+    "plan": "Main Plan",
+    "name": "Benefit of Awas Yojana",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "awas yojna"
+   },
+   {
+    "id": 120792580,
+    "plan": "Main Plan",
+    "name": "VPRP demand for Fasal Bima",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "fasal bima"
+   },
+   {
+    "id": 121513471,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "mid day meal"
+   },
+   {
+    "id": 121738538,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "ongoing",
+    "cost": 129000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "chamgudokhurd me parsatola tola prathmik school me RO coolar ka adhishthoan"
+   },
+   {
+    "id": 121738609,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "not_started",
+    "cost": 129000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chamgudokalan (350087)",
+    "description": "chamgudokala aganwadi me RO water coolar ka abhisthapn"
+   },
+   {
+    "id": 121738849,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "not_started",
+    "cost": 129000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Charkipahri (350055)",
+    "description": "gram charkipahari aganwadi harijan tola me RO water coolar ka adhisthapan"
+   },
+   {
+    "id": 121797618,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Gym Youth Club, Child friendly Park etc.",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "gram panchayat birsodih me vibhin place par RCC banch ka adhisthapan"
+   },
+   {
+    "id": 121798973,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Charkipahri (350055)",
+    "description": "gram charkipahari me shankar yadavghar se mahto talab tak nali nirman"
+   },
+   {
+    "id": 121796041,
+    "plan": "Main Plan",
+    "name": "Purchase of litter/ dustbin/ segregation bins to be fixed at public places",
+    "status": "ongoing",
+    "cost": 375000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "panchayat birsodih me sachool aaganwadi or ana place kpar dustbin ka adhisthpan"
+   },
+   {
+    "id": 121796494,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 27000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "chamgudokhurd khurd prathmik school me toilets marmati"
+   },
+   {
+    "id": 121801023,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "not_started",
+    "cost": 69000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "swasth up kendra birsodih me functional runing water ka adhisthapan"
+   },
+   {
+    "id": 121738782,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "ongoing",
+    "cost": 129000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chamgudokhurd (350056)",
+    "description": "chamgudokhurd me aganwadi kendra me RO water coolar ka adhisthapan"
+   },
+   {
+    "id": 121738070,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "ongoing",
+    "cost": 129000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Birsodih (349874)",
+    "description": "birsodih aaganwadi kendra me RO water coolar ka adhithpan"
+   }
+  ]
+ }
+}

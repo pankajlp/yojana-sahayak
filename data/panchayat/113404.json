@@ -1,0 +1,2498 @@
+{
+ "lgd": 113404,
+ "name": "Barkatha North",
+ "block": "Barkatha",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3527,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T02:28:21",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 1746721.0,
+   "received": 995865.0,
+   "spent": 2057300.0,
+   "unspent": 685286.0,
+   "untied": {
+    "received": 398346.0,
+    "spent": 795200.0,
+    "unspent": 109767.0
+   },
+   "tied": {
+    "received": 597519.0,
+    "spent": 1262100.0,
+    "unspent": 575519.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 419385.0,
+   "received": 2029434.0,
+   "spent": 702098.0,
+   "unspent": 1746721.0,
+   "untied": {
+    "received": 811774.0,
+    "spent": 327378.0,
+    "unspent": 506621.0
+   },
+   "tied": {
+    "received": 1217660.0,
+    "spent": 374720.0,
+    "unspent": 1240100.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 139963252,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAME BARKATHA SAHU TOLA ME BASO MAHTO GAR SE BUDHAN MAHTO KE GAR TAKNALI NIRMAN"
+   },
+   {
+    "id": 139176531,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 139991122,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GARAM BARKATHA ME BIRENDRA RAJAK KE GAR PAS KOP MAROMATI"
+   },
+   {
+    "id": 141904783,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141905378,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 141907172,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141908859,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 141904368,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Beti Bachao Beti Padao"
+   },
+   {
+    "id": 141911301,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 137781078,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 137783808,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 137783351,
+    "plan": "Main Plan",
+    "name": "Organize Mental Health Awareness Camps  & Development of IEC materials on Mental Health",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organize Mental Health Awareness Camps & Development of IEC materials on Mental Health"
+   },
+   {
+    "id": 137784414,
+    "plan": "Main Plan",
+    "name": "Organizing awareness program / IEC Campaign on Menstrual Health and Hygiene",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organizing awareness program / IEC Campaign on Menstrual Health and Hygiene"
+   },
+   {
+    "id": 137785333,
+    "plan": "Main Plan",
+    "name": "Awareness on Discrimination against SC/ST/PVTG/religious minority communities (Social exclusion)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness on Discrimination against SC/ST/PVTG/religious minority communities (Social exclusion)"
+   },
+   {
+    "id": 137788168,
+    "plan": "Main Plan",
+    "name": "Conduct IEC/awareness and  inclusion camps for social protection and beneficiary-oriented schemes",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Conduct IEC/awareness and inclusion camps for social protection and beneficiary-oriented schemes"
+   },
+   {
+    "id": 139177533,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 137789389,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign about UDID",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign about UDID"
+   },
+   {
+    "id": 139181076,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 139183166,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 139965499,
+    "plan": "Main Plan",
+    "name": "Construction of community level large Grey Water Management systems like DEWATS Phytorids etc.",
+    "status": "not_started",
+    "cost": 157475,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GARAM BARKATHA NAYADIH CHATH GHAT ME DULAYEGHAT SIDI NIRMAN"
+   },
+   {
+    "id": 141910706,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 141774226,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkattha middle school parisar mein chabutra marvati"
+   },
+   {
+    "id": 141772194,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Paver Blocks for Better Roads culverts, bridges, ferries, waterways, and other means of communication and Public Spaces.",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Gram barkattha mein Rajkumar Das ka boundary se Jagdish Ravidas ke ghar Tak PCC path Nirman"
+   },
+   {
+    "id": 141966600,
+    "plan": "Main Plan",
+    "name": "Land Development",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "Gram parbata balki yadav ke ghar se soni ravidas ke ghar tak pcc path nirman"
+   },
+   {
+    "id": 141968399,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha Dakdih me chhath ghat par sidhi nirman"
+   },
+   {
+    "id": 139989198,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 25000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAM BARKATHA ME PRASIDI RAVIDAS GAR PAS KUP MAROMATI"
+   },
+   {
+    "id": 141966810,
+    "plan": "Main Plan",
+    "name": "Land Development",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha dakdih me sanyay yadav ke ghar se kishore ram ke ghar tak pcc path nirman"
+   },
+   {
+    "id": 141967929,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "Gram parbata me mahavir mandir ke pas jalminar marramati"
+   },
+   {
+    "id": 141968116,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 120000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha mallah tola me premchand mallah ghar se krishna mallah ke ghar tak nali nirman"
+   },
+   {
+    "id": 141907596,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 141910406,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 141969343,
+    "plan": "Main Plan",
+    "name": "Land Development",
+    "status": "not_started",
+    "cost": 75,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "own fund"
+   },
+   {
+    "id": 137641344,
+    "plan": "Main Plan",
+    "name": "Facilitate asset construction demand",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate asset construction demand"
+   },
+   {
+    "id": 142096404,
+    "plan": "Main Plan",
+    "name": "Maintenance of Store Room in GP Bhawan",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance of Store Room in GP Bhawan"
+   },
+   {
+    "id": 142096484,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of GP Building Punlic Building, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgaradation of GP Building, Punlic Building, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices."
+   },
+   {
+    "id": 142096546,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of Retaining Walls/ Fences",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgaradation of Retaining Walls/ Fences"
+   },
+   {
+    "id": 142096649,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Baby feeding rooms in public spaces",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Baby feeding rooms in public spaces"
+   },
+   {
+    "id": 142096765,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Feed Mill and related works",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Feed Mill and related works"
+   },
+   {
+    "id": 142096821,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Grain storage building./ facilities / Warehouse/cold storages under VB-G RAM G",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Grain storage building./ facilities / Warehouse/cold storages under VB-G RAM G"
+   },
+   {
+    "id": 142096791,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Grain drying platform",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Grain drying platform"
+   },
+   {
+    "id": 142096680,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Culvert (VB-G RAM G)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Culvert (VB-G RAM G)"
+   },
+   {
+    "id": 142096715,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Cyclone Shelter (VB-G RAM G)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Cyclone Shelter (VB-G RAM G)"
+   },
+   {
+    "id": 142097118,
+    "plan": "Main Plan",
+    "name": "Maintenance/upgradation/Repair of Gym Youth Club, culture centres/Public Park, Playground",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/upgradation/Repair of Gym, Youth Club, culture centres/Public Park, Playground"
+   },
+   {
+    "id": 142097151,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradationt of Weaving centre for SHGs and other entrepreneurs",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradationt of Weaving centre for SHGs and other entrepreneurs"
+   },
+   {
+    "id": 142097190,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of sanitary pad vending machines and incinerators in in public buildings (schools health centres, GP building etc).",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of sanitary pad vending machines and incinerators in in public buildings (schools, health centres, GP building etc)."
+   },
+   {
+    "id": 142097247,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of lights/streetlights",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of lights/streetlights"
+   },
+   {
+    "id": 142097228,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of ramps with handrails in public buildings",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of ramps with handrails in public buildings"
+   },
+   {
+    "id": 141771820,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 169494,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Gram barkattha mein bhelwa Nadi anganbadi se chabutra road Tak PCC path Nirman"
+   },
+   {
+    "id": 139985573,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAM BARKATHA DAKDIH MI VICKI KUMAR KE GAR SE MAHESH RAM KE GAR TAK NALI NIRMAN"
+   },
+   {
+    "id": 137640274,
+    "plan": "Main Plan",
+    "name": "Facilitate access to housing related benefits for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to housing related beenfits for eligible households"
+   },
+   {
+    "id": 137780161,
+    "plan": "Main Plan",
+    "name": "Awareness Program/ Rallies / Street Play on child marriage child labour, child marriage, trafficking",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Program/ Rallies / Street Play on child marriage, child labour, child marriage, trafficking"
+   },
+   {
+    "id": 137782012,
+    "plan": "Main Plan",
+    "name": "Oranizing awareness program to celebrate Village Health and Nutrition Days",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing awareness program to celebrate Village Health and Nutrition Days"
+   },
+   {
+    "id": 137782647,
+    "plan": "Main Plan",
+    "name": "Organize Mental Health Awareness Camps  & Development of IEC materials on Mental Health",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organize Mental Health Awareness Camps & Development of IEC materials on Mental Health"
+   },
+   {
+    "id": 141965900,
+    "plan": "Main Plan",
+    "name": "Procurement/Installationof furniture for school - (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 280475,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Procurement/Installationof furniture for school - (Desk, bench , black boards)"
+   },
+   {
+    "id": 142096435,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of Bus Stand Shed Ghats Graveyard/ Cemetery/Crematorium",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgaradation of Bus Stand Shed, Ghats Graveyard/ Cemetery/Crematorium"
+   },
+   {
+    "id": 142096517,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of Library (Books Journals and Periodicals)/ Installation Audio Visual aid)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgaradation of Library (Books, Journals and Periodicals)/ Installation Audio Visual aid)"
+   },
+   {
+    "id": 141969216,
+    "plan": "Main Plan",
+    "name": "Installation of Information Board",
+    "status": "not_started",
+    "cost": 25,
+    "category": "Audio Visual Equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "own theme"
+   },
+   {
+    "id": 137785895,
+    "plan": "Main Plan",
+    "name": "Facilitate access to NSAP widow pension benefits for eligible beneficiaries",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to NSAP widow pension benefits for eligible beneficiaries"
+   },
+   {
+    "id": 137786346,
+    "plan": "Main Plan",
+    "name": "Facilitate access to NSAP widow pension benefits for eligible beneficiaries",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to NSAP widow pension benefits for eligible beneficiaries"
+   },
+   {
+    "id": 139181933,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 139987558,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAM PANCHAT BARKATHA ANTARGAT KARAB CHAPANAL MAROMATI"
+   },
+   {
+    "id": 141772977,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 130505,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Gram barkattha kundli wala Nadi ke upar pipal ped pass chabutra Nirman"
+   },
+   {
+    "id": 141908345,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 141909450,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups"
+   },
+   {
+    "id": 141968267,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "Gram parbata me santosh das ke ghar ke pas chapanal me handwash adhisthapan"
+   },
+   {
+    "id": 141968701,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 30605,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Providing taps for drinking, handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc."
+   },
+   {
+    "id": 139980646,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAME BARKATHA ME JADU SAW KE JAMIN PAR CHAPANAL SE JAL NAL HANDPAMP KA ADOSHATI"
+   },
+   {
+    "id": 139983027,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 120000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GARAM BARKATHA ME BANSI YADAV GAR SE G T ROD TAK NALI NIRMAN"
+   },
+   {
+    "id": 140041412,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "gram barkatha parkhand parishwar naya godam pipal pead pas chabutra nirman"
+   },
+   {
+    "id": 140045494,
+    "plan": "Main Plan",
+    "name": "Construction of Store Room in GP Bhawan",
+    "status": "not_started",
+    "cost": 117000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "panchatiya bhawan barkatha ke bagal me chubatra ka nirman"
+   },
+   {
+    "id": 140050017,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "panchaiyat sachiyal barkatha north me prsasnik kharch"
+   },
+   {
+    "id": 139178500,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 139182583,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 139183697,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 139184377,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 122223002,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of health card/ health insurance",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "helth"
+   },
+   {
+    "id": 122239416,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 310,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "own fund"
+   },
+   {
+    "id": 122223526,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for Animal Husbandry (Construction of Cattle Shed) asset demands under MGNREGA",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Banking Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "rural"
+   },
+   {
+    "id": 122224567,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "HOUSE"
+   },
+   {
+    "id": 122225149,
+    "plan": "Main Plan",
+    "name": "Household Sanitation - Construction of IHHL for eligible HHs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "GRAM SHBA"
+   },
+   {
+    "id": 122225677,
+    "plan": "Main Plan",
+    "name": "Access to Maternal Benefits",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "AWERNSS"
+   },
+   {
+    "id": 122227066,
+    "plan": "Main Plan",
+    "name": "Maintenance of school buildings",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "GARAM"
+   },
+   {
+    "id": 121727296,
+    "plan": "Main Plan",
+    "name": "Construction of RAMPS",
+    "status": "not_started",
+    "cost": 112746,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha nourth panchat ke sarjanik sthal par rcc baich ka nirman"
+   },
+   {
+    "id": 121264432,
+    "plan": "Main Plan",
+    "name": "Skilling centres at Block and District level",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "public work"
+   },
+   {
+    "id": 121264516,
+    "plan": "Main Plan",
+    "name": "Awareness Progarm on symptoms of anemia; vicious cycle of anemia preventive and curative measures of anemia",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "public work"
+   },
+   {
+    "id": 121261702,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill dev"
+   },
+   {
+    "id": 121262227,
+    "plan": "Main Plan",
+    "name": "Training under Pradhan Mantri Kaushal Vikas Yojana",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "agriculture"
+   },
+   {
+    "id": 121262695,
+    "plan": "Main Plan",
+    "name": "IEC / awareness campaign on PMJAY Scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "helth card"
+   },
+   {
+    "id": 121262826,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of social protection schemes and other beneficiary oriented schemes",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "camp mod"
+   },
+   {
+    "id": 121272183,
+    "plan": "Main Plan",
+    "name": "Awareness Program/ Rallies / Street Play on child marriage child labour, child marriage, trafficking",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121272242,
+    "plan": "Main Plan",
+    "name": "Greywater management system",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Movable Sanitation Asset",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Parbata (368336)",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121272297,
+    "plan": "Main Plan",
+    "name": "VPRP SDP :Issues related to single women/widows (Social exclusion)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "house"
+   },
+   {
+    "id": 121272375,
+    "plan": "Main Plan",
+    "name": "Construction of Gram Panchayat Bhawan",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "public work"
+   },
+   {
+    "id": 121272424,
+    "plan": "Main Plan",
+    "name": "Wall Paintings for awareness",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 121272524,
+    "plan": "Main Plan",
+    "name": "Wall Paintings for awareness",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "woranesh"
+   },
+   {
+    "id": 121272615,
+    "plan": "Main Plan",
+    "name": "Co-Location of CSC",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrical Installation and Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "health"
+   },
+   {
+    "id": 121272681,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "system"
+   },
+   {
+    "id": 121272790,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on anemia and related issues",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "child"
+   },
+   {
+    "id": 121272875,
+    "plan": "Main Plan",
+    "name": "Distribution of various aids / assertive devices to the special need children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "child"
+   },
+   {
+    "id": 121272942,
+    "plan": "Main Plan",
+    "name": "Awareness Program/ Rallies / Street Play on child marriage child labour, child marriage, trafficking",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "child"
+   },
+   {
+    "id": 121273033,
+    "plan": "Main Plan",
+    "name": "Equipment for Hospital/ Ambulance service/ Health Centres",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "healrth"
+   },
+   {
+    "id": 121273081,
+    "plan": "Main Plan",
+    "name": "Social Protection Facilitation centres",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "social"
+   },
+   {
+    "id": 121342213,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Faecal Sludge Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "public work"
+   },
+   {
+    "id": 121342450,
+    "plan": "Main Plan",
+    "name": "Installation of Biometric/ IRIS/ Webcam/CCTV",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "system"
+   },
+   {
+    "id": 121342539,
+    "plan": "Main Plan",
+    "name": "Awareness generation to include millets in diets through Anganwadi Mid-Day meal and PD scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation to include millets in diets through Anganwadi, Mid-Day meal and PD scheme"
+   },
+   {
+    "id": 121387007,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 125000,
+    "category": "Household Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha me banshi yadav ke ghar se ganesh yadav ke ghar tak purana nali mirman"
+   },
+   {
+    "id": 121391056,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 175000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha me hat bajar me samuhik nal jal hand was adhdrist"
+   },
+   {
+    "id": 121395452,
+    "plan": "Main Plan",
+    "name": "Augmentation of existing sources of Drinking Water",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "barkatha n panchat me purana tenkar maromati tanki chang"
+   },
+   {
+    "id": 121387758,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Household Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha me banshi yadav ke ghar ke pas sokhata ghara nirman"
+   },
+   {
+    "id": 121394027,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Household Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha me ranjit yadav kr ghar se baso mahto ke ghar tak nali nirman"
+   },
+   {
+    "id": 121397961,
+    "plan": "Main Plan",
+    "name": "Drainage line for grey water",
+    "status": "not_started",
+    "cost": 40000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "garam parbata me kartik ravidas ke gar ke samne cop maromati"
+   },
+   {
+    "id": 121388969,
+    "plan": "Main Plan",
+    "name": "Clean up drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha me most malti devi ghar ke samne sokhata ghara nirman"
+   },
+   {
+    "id": 121392028,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 88059,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "garam panchay barkatha north me sabhi karab chapanal ka maromati"
+   },
+   {
+    "id": 121396683,
+    "plan": "Main Plan",
+    "name": "Chlorinization of drinking water source",
+    "status": "not_started",
+    "cost": 40000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "barkatha dakdih me vicky kumar ghar ke pas sarjnik kup maromati"
+   },
+   {
+    "id": 121400674,
+    "plan": "Main Plan",
+    "name": "Repair of drainage channel",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "barkatha me sabu khatun ke gar me soktha ghara nirman"
+   },
+   {
+    "id": 121401371,
+    "plan": "Main Plan",
+    "name": "Cleanliness Awareness Drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha me khuboo khatun ke ghar soktha ghara nerman"
+   },
+   {
+    "id": 121401782,
+    "plan": "Main Plan",
+    "name": "Clean up drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha ps shool me soktha ghara nerman"
+   },
+   {
+    "id": 121402098,
+    "plan": "Main Plan",
+    "name": "Clean up drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha dharmshla me soktha ghara nirman"
+   },
+   {
+    "id": 121433792,
+    "plan": "Main Plan",
+    "name": "Construction of smart classes in school",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "child"
+   },
+   {
+    "id": 121434114,
+    "plan": "Main Plan",
+    "name": "Construction of Toilets",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "child"
+   },
+   {
+    "id": 121402348,
+    "plan": "Main Plan",
+    "name": "Clean up drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha sahu tola me soktha ghara nirman"
+   },
+   {
+    "id": 121402977,
+    "plan": "Main Plan",
+    "name": "Clean up drive",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha sahu tola khero saw ghar ke pas soktha ghara nirman"
+   },
+   {
+    "id": 121403603,
+    "plan": "Main Plan",
+    "name": "Chlorinization of drinking water source",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "parkhand parisar mandar ke pas purana cup maromati"
+   },
+   {
+    "id": 121423380,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "GARAM PARBATA ME RANJIT RAVIDAS KE JAMIN SE VINOD RAVIDASKE GAR TAK PCC PAT NIRMAN"
+   },
+   {
+    "id": 121423646,
+    "plan": "Main Plan",
+    "name": "Construction/ Establishment of Libraray (Books Journals and Periodicals)/ Installation Audio Visual aid",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "BARKATHA MS SHOOL ME CHUBTRA NIRMAN"
+   },
+   {
+    "id": 121405052,
+    "plan": "Main Plan",
+    "name": "Cleanliness Awareness Drive",
+    "status": "not_started",
+    "cost": 60000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha n panchay me sarjnik 10unit soktha ghara nirman"
+   },
+   {
+    "id": 121622613,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "system"
+   },
+   {
+    "id": 121622733,
+    "plan": "Main Plan",
+    "name": "Construction of overhead Tank",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "system"
+   },
+   {
+    "id": 121622662,
+    "plan": "Main Plan",
+    "name": "Co-Location of CSC",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Electrical Installation and Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "health"
+   },
+   {
+    "id": 121622812,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "land improvement"
+   },
+   {
+    "id": 121622876,
+    "plan": "Main Plan",
+    "name": "Construction of RAMPS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "health"
+   },
+   {
+    "id": 121622939,
+    "plan": "Main Plan",
+    "name": "Construction of Retaining Walls/ Fencing Work",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "land impro"
+   },
+   {
+    "id": 121623003,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "roads"
+   },
+   {
+    "id": 121623067,
+    "plan": "Main Plan",
+    "name": "Construction of Store Room in GP Bhawan",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "works p"
+   },
+   {
+    "id": 121623134,
+    "plan": "Main Plan",
+    "name": "Construction of Toilets",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "health"
+   },
+   {
+    "id": 121623196,
+    "plan": "Main Plan",
+    "name": "Construction of Water treatment plant",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "water"
+   },
+   {
+    "id": 121623261,
+    "plan": "Main Plan",
+    "name": "Electric connection",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "rural"
+   },
+   {
+    "id": 121623350,
+    "plan": "Main Plan",
+    "name": "Green Fencing and Plantation",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "system"
+   },
+   {
+    "id": 121623436,
+    "plan": "Main Plan",
+    "name": "Hand washing units",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "hand unit"
+   },
+   {
+    "id": 121623482,
+    "plan": "Main Plan",
+    "name": "Installation of Biometric/ IRIS/ Webcam/CCTV",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "system"
+   },
+   {
+    "id": 121623573,
+    "plan": "Main Plan",
+    "name": "Installation of Information Board",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "bord work"
+   },
+   {
+    "id": 121623635,
+    "plan": "Main Plan",
+    "name": "Installation of Solar lights",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "public works"
+   },
+   {
+    "id": 121623714,
+    "plan": "Main Plan",
+    "name": "Installation of Solar lights",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "light works"
+   },
+   {
+    "id": 121623782,
+    "plan": "Main Plan",
+    "name": "Installation of Tubewell",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "tubewell"
+   },
+   {
+    "id": 121624069,
+    "plan": "Main Plan",
+    "name": "Procurement of Furniture",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "publick work"
+   },
+   {
+    "id": 121624192,
+    "plan": "Main Plan",
+    "name": "Procurement of Weighing Machine",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Medical Supplies",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "healih"
+   },
+   {
+    "id": 121724777,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "ongoing",
+    "cost": 30000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "prakhand barkatha antargat karayrat kaniy abhiyanta aewan operator ka mandeyh"
+   },
+   {
+    "id": 121724916,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "ongoing",
+    "cost": 3000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "15vin vit ka warsik ankekshn dal ki Rashi"
+   },
+   {
+    "id": 121726774,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "gram parbata me ranjeet ravidas ke jamin se binod ravidas ke ghar tak pcc path nerman"
+   },
+   {
+    "id": 121726976,
+    "plan": "Main Plan",
+    "name": "Hand washing units",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha ms shool me chabutra nirman"
+   },
+   {
+    "id": 121342757,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "public work"
+   },
+   {
+    "id": 122224762,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "AWERNESS"
+   },
+   {
+    "id": 122225009,
+    "plan": "Main Plan",
+    "name": "Construction of Child Friendly Corner in AWC/ School/ GP/ Public Building",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Skill Development",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAM SABHA"
+   },
+   {
+    "id": 122226665,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "HELTH"
+   },
+   {
+    "id": 122226577,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SKILL DEV"
+   },
+   {
+    "id": 122226827,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "GARAM"
+   },
+   {
+    "id": 122226934,
+    "plan": "Main Plan",
+    "name": "Construction /Maintenance of child friendly toilets in AWC/School",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Medical Supplies",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "EDUCATIN"
+   },
+   {
+    "id": 122230710,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "garam sabha"
+   },
+   {
+    "id": 122230832,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "garam sabha"
+   },
+   {
+    "id": 122240555,
+    "plan": "Main Plan",
+    "name": "Construction of Community Sanitary Complex",
+    "status": "not_started",
+    "cost": 175000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha dakadi me chhat ghat par sidhi nirman"
+   },
+   {
+    "id": 122240763,
+    "plan": "Main Plan",
+    "name": "Construction of Community Sanitary Complex",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "gp barkatha me 10 uint soak pit ka nirman"
+   },
+   {
+    "id": 122224330,
+    "plan": "Main Plan",
+    "name": "Sanitary Pad vending machines & incinerators",
+    "status": "not_started",
+    "cost": 10,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "GRAM SABHA"
+   },
+   {
+    "id": 122223320,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 122223663,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "manrega"
+   },
+   {
+    "id": 122223990,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "HEALTH"
+   },
+   {
+    "id": 122224444,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "STATE AWERNESS"
+   },
+   {
+    "id": 121423213,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "PARKHAND BARKATHA ANTARGAT KARYAT JE YA OPRETEAR KA MANDEV"
+   },
+   {
+    "id": 122238836,
+    "plan": "Main Plan",
+    "name": "Construction of Community Sanitary Complex",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha me banshi yadav ke ghar se ganesh yadav ke ghar tak purani nali ka marimati"
+   },
+   {
+    "id": 121389703,
+    "plan": "Main Plan",
+    "name": "Awareness Generation on cleanliness and sanitation",
+    "status": "not_started",
+    "cost": 45000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "barkatha me ramchandra das co bhola ravidas ghar ke samne sarjanik cop marmati"
+   },
+   {
+    "id": 121727177,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 160000,
+    "category": "Irrigation Sources",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha durga tampal ke samne dharmshla pas fivar block ka nirman"
+   },
+   {
+    "id": 121404180,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "not_started",
+    "cost": 40000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Parbata (368336)",
+    "description": "g parbata me sanjay pandey ke ghar ke pas cup maromati"
+   },
+   {
+    "id": 121392719,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 143059,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "barkatha dak dih me vicki kumar ke ghar se mahesh ram ke ghar tak packi nali nirman"
+   },
+   {
+    "id": 127683608,
+    "plan": "Supplementary Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "ongoing",
+    "cost": 60000,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "plus 2 high school barkatha me bench desk ka adhishtapan"
+   },
+   {
+    "id": 127683612,
+    "plan": "Supplementary Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "Honorarium of 15th fc je and acco 2026-2027"
+   },
+   {
+    "id": 127683615,
+    "plan": "Supplementary Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 3000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "Auditor fee f.y 2023-24"
+   },
+   {
+    "id": 127683603,
+    "plan": "Supplementary Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "ongoing",
+    "cost": 60000,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Rajkiya middle school barkatha me table chair and dustbin kaadhsihatapn"
+   },
+   {
+    "id": 127684105,
+    "plan": "Supplementary Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 72996,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Middle school barkatha me chabutra nirman"
+   },
+   {
+    "id": 130479011,
+    "plan": "Supplementary Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 110000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha nayadih aur daakdih me RCC bench ka adhisthapan"
+   },
+   {
+    "id": 130479543,
+    "plan": "Supplementary Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 110000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Parbata (368336)",
+    "description": "Barkatha parbata me RCC bench ka adhisthapan"
+   },
+   {
+    "id": 130478165,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha Kundilwa nadi ke pas shiv mandir ke samne chapanal me handwash jal nal ki vyaystha"
+   },
+   {
+    "id": 130478629,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Parbata (368336)",
+    "description": "Barkatha ke parbata me muniya devi ghar ke samne handwash se jal nal ki vyaystha"
+   },
+   {
+    "id": 130478843,
+    "plan": "Supplementary Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha sonar mohallah me babu mallah ke ghar se ramchandra soni ke ghar tak nali me dhakaan nirman"
+   },
+   {
+    "id": 130479416,
+    "plan": "Supplementary Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 110000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha Bazar me RCC bench ka adhisthapan"
+   },
+   {
+    "id": 130478364,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barahkatha (368337)",
+    "description": "Barkatha dakdih me gulabi ram ghar ke bagal me chapanal me handwash jal nal ki vyaystha"
+   }
+  ]
+ }
+}

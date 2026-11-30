@@ -1,0 +1,1592 @@
+{
+ "lgd": 113385,
+ "name": "Chepakala",
+ "block": "Barkagaon",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3526,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T02:13:29",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 2465691.0,
+   "received": 1311570.0,
+   "spent": 2847937.0,
+   "unspent": 929324.0,
+   "untied": {
+    "received": 524628.0,
+    "spent": 596180.0,
+    "unspent": 780061.0
+   },
+   "tied": {
+    "received": 786942.0,
+    "spent": 2251757.0,
+    "unspent": 149263.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 705411.0,
+   "received": 2889880.0,
+   "spent": 1129600.0,
+   "unspent": 2465691.0,
+   "untied": {
+    "received": 1286152.0,
+    "spent": 436600.0,
+    "unspent": 851613.0
+   },
+   "tied": {
+    "received": 1603728.0,
+    "spent": 693000.0,
+    "unspent": 1614078.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 139004060,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "GRAM HUDUWA ME BIRENDRA RAJWAR KE GHAR SE RAMESHWAR TURI KE GHAR TAK NALI NIRMAN"
+   },
+   {
+    "id": 137578571,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 137756135,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 137754134,
+    "plan": "Main Plan",
+    "name": "Facilitate access to housing related benefits for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to housing related beenfits for eligible households"
+   },
+   {
+    "id": 139238689,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 195000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM CHEPAKALAN ME UTKARMIT PRATHIM VIDHYALY UPAR TOLA ME SOCHALAY NIRMAN"
+   },
+   {
+    "id": 139240036,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 195000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "GRAM HUDUWA SAMUDAYAK BHAWAN KE SAMNE SOCHLAY NIRMAN"
+   },
+   {
+    "id": 138512959,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 137580049,
+    "plan": "Main Plan",
+    "name": "Facilitate access to housing related benefits for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate access to housing related beenfits for eligible households"
+   },
+   {
+    "id": 137753133,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 139464874,
+    "plan": "Main Plan",
+    "name": "Procurement of Computer Printer, UPS, etc.",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "UTKRAMIT PRATHMIK VIDYALAY UPARTOLA CHEPAKALA ME BACHO KE PRASHIKSHAN HETU SMART CLASS NIRMAN"
+   },
+   {
+    "id": 139471216,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 125000,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "HUDUWA SAMUDAYIK BHAWAN KE SAMNE HIGH MASK LIGHT ADHISHTHAPAN"
+   },
+   {
+    "id": 139490809,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 230000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Gugra (368794)",
+    "description": "JUGRA KE PANKAWA ME SHMSHAN SHED NIRMAN"
+   },
+   {
+    "id": 139493840,
+    "plan": "Main Plan",
+    "name": "Installation of Solar Lights in Gram Panchayat",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Plant & Machinery",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA PANCHAYAT ANTARGAT SARVJANIK STHALO ME SOLAR LIGHT ADHISHTHAPAN"
+   },
+   {
+    "id": 139559433,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Blocks for Better Roads culverts, bridges, ferries, waterways, and other means of communication and Public Spaces.",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "HUDUWA RUPLAL TURI KE GHR SE JAYLAL MAHTO KE GHR TK PAVOR BLOCK PATH NIRMAN"
+   },
+   {
+    "id": 139545549,
+    "plan": "Main Plan",
+    "name": "Construction of Market/ haat bazaar",
+    "status": "not_started",
+    "cost": 335000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA BAZAAR HETU BAZAAR SHED NIRMAN"
+   },
+   {
+    "id": 139242709,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Gugra (368794)",
+    "description": "GRAM JUGRA PANDNWATAND ME PAYJAL HETU JAL MINAR"
+   },
+   {
+    "id": 139552733,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Arahara (368795)",
+    "description": "ARAHARA LUKUIYA GULAB MAHTO KE GHR SE RATAN MAHTO KE GHR TK EET SOLING EWAM PCC PATH NIRMAN"
+   },
+   {
+    "id": 139668059,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "HUDUWA ME VISHTHAPIT PARIWAR HETU SOLAR JALMINAR ADHISHTHAPAN"
+   },
+   {
+    "id": 139672508,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Gugra (368794)",
+    "description": "JUGRA GANESHI DAH ME NADI KE UPAR PULIYA NIRMAN"
+   },
+   {
+    "id": 137579404,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 139680660,
+    "plan": "Main Plan",
+    "name": "Construction of toilets in public institutions",
+    "status": "not_started",
+    "cost": 195000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA BAZAR SHED KE PAS SAMUDAYIK SOCHALAY NIRMAN"
+   },
+   {
+    "id": 140169672,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140170301,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140170819,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140171721,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140172147,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140173569,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140173992,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140175377,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140178012,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140179195,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140172616,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140174677,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140183924,
+    "plan": "Main Plan",
+    "name": "Construction of community level large Grey Water Management systems like DEWATS Phytorids etc.",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Gugra (368794)",
+    "description": "Construction of community level large Grey Water Management systems like DEWATS, Phytorids etc."
+   },
+   {
+    "id": 140187028,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA LUTUWA ME PEYJAL HETU BOREWELL ADHISHTHAPAN"
+   },
+   {
+    "id": 140188668,
+    "plan": "Main Plan",
+    "name": "Gram Panchayat Operational Expenses - Electricity Internet, BharatNet Wifi/Telephone, Water Charges, Postal, Printing charges & other Office Expenses",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Gram Panchayat Operational Expenses -JE ACCO SALLERY UPASKAR KRAY AUDIT FEE Electricity, Internet, BharatNet Wifi/Telephone, Water Charges, Postal, Printing charges & other Office Expenses"
+   },
+   {
+    "id": 140175989,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140176420,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140177533,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140204027,
+    "plan": "Main Plan",
+    "name": "Skilling centres at Block and District level",
+    "status": "not_started",
+    "cost": 5,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Gugra (368794)",
+    "description": "Skilling centres at Block and District level"
+   },
+   {
+    "id": 140197843,
+    "plan": "Main Plan",
+    "name": "Establish Primary/Food Processing units/project",
+    "status": "not_started",
+    "cost": 445000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "Establish Primary/Food Processing units/project"
+   },
+   {
+    "id": 140207095,
+    "plan": "Main Plan",
+    "name": "Setting up of Poultry/piggery/duckery/animal feed unit",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Arahara (368795)",
+    "description": "Setting up of Poultry/piggery/duckery/animal feed unit"
+   },
+   {
+    "id": 140208396,
+    "plan": "Main Plan",
+    "name": "Create awareness on volunteering and community support initiatices including animal welfare activities",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Create awareness on volunteering and community support initiatices, including animal welfare activities"
+   },
+   {
+    "id": 137754854,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 137758287,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 139445441,
+    "plan": "Main Plan",
+    "name": "Construction of community soak pits for Grey Water Management",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA PANCHAYAT ANTARGAT SABHI GRAMO ME KUL 40 SOKHTA GADHA NIRMAN"
+   },
+   {
+    "id": 140173169,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 140178688,
+    "plan": "Main Plan",
+    "name": "Distribution of any beneficiary oriented items/services as per local needs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of any beneficiary oriented items/services as per local needs"
+   },
+   {
+    "id": 143122738,
+    "plan": "Main Plan",
+    "name": "Facilitate asset construction demand",
+    "status": "not_started",
+    "cost": 1000000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Facilitate asset construction demand"
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 121429504,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "NRLM YOJNA"
+   },
+   {
+    "id": 121429896,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "DDUGKY YOJNA"
+   },
+   {
+    "id": 121430132,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "DDUGJY YOJNA TRAINING"
+   },
+   {
+    "id": 121430338,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Deworming",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "AWARENESS PROGRAM"
+   },
+   {
+    "id": 121431175,
+    "plan": "Main Plan",
+    "name": "VPRP- SDP - malnutrition (Health and Nutrition",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "AWARENESS ON BETI BACHAO BETI PADHAO"
+   },
+   {
+    "id": 121431634,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- Mosquito nets",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "N H MISSION"
+   },
+   {
+    "id": 121432632,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SAMGRA SIKHSA ABHIYAN"
+   },
+   {
+    "id": 121433348,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP Covid Vaccine Hesitancy (Health and nutrition)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "AWARENESS PROGRAM"
+   },
+   {
+    "id": 121434045,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development - Construction of Pond/water Tank/Well",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MGNREGA NREP"
+   },
+   {
+    "id": 121434182,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Borewell/Ring well/Tube Well",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "JAL JEEVAN MISSION"
+   },
+   {
+    "id": 121434369,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Check dams",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PM KRISHI SINCHAYI YOJNA"
+   },
+   {
+    "id": 121436372,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Take Home Ration in Anganwadi",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "POSHAN ABHIYAN"
+   },
+   {
+    "id": 121437137,
+    "plan": "Main Plan",
+    "name": "Camp for Inclusion of name of beneficiary in PDS and other schemes",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Pds Campaign"
+   },
+   {
+    "id": 121438204,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "not_started",
+    "cost": 40000,
+    "category": "Faecal Sludge Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Hudua (368790)",
+    "description": "GRAM HUDUWA ME PANCH VIBHINN JALSHROTON KE SAMNE 5 ADAD SOAK PIT NIRMAN"
+   },
+   {
+    "id": 121438649,
+    "plan": "Main Plan",
+    "name": "Construction of Community Sanitary Complex",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM CHEPAKALA LUTUWA ME SNANAGAR NIRMAN"
+   },
+   {
+    "id": 122056401,
+    "plan": "Main Plan",
+    "name": "Awareness Progarm on symptoms of anemia; vicious cycle of anemia preventive and curative measures of anemia",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "child friendly awareness program"
+   },
+   {
+    "id": 122057905,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School Technical Educational Institute/ Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "zero dropout"
+   },
+   {
+    "id": 122062558,
+    "plan": "Main Plan",
+    "name": "Procurement of Sports Items",
+    "status": "not_started",
+    "cost": 3000,
+    "category": "Medical & Health Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Chirudih (368788)",
+    "description": "football for player"
+   },
+   {
+    "id": 122063727,
+    "plan": "Main Plan",
+    "name": "Yoga Training",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "yoga training"
+   },
+   {
+    "id": 122064328,
+    "plan": "Main Plan",
+    "name": "Awareness camp on different schemes related to special children",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "awareness programme for special child"
+   },
+   {
+    "id": 122072124,
+    "plan": "Main Plan",
+    "name": "Demonstration of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "supplemwnry food"
+   },
+   {
+    "id": 122072851,
+    "plan": "Main Plan",
+    "name": "Construction of smart classes in school",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "smart classes"
+   },
+   {
+    "id": 122073065,
+    "plan": "Main Plan",
+    "name": "Campaigning on different healthy practices",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "use of toilets"
+   },
+   {
+    "id": 122073562,
+    "plan": "Main Plan",
+    "name": "Campaigning on different healthy practices/ Personal Hygiene",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "mensturation hygene"
+   },
+   {
+    "id": 122073985,
+    "plan": "Main Plan",
+    "name": "Installation of RO unit for drinking water in AWC/ Schools",
+    "status": "not_started",
+    "cost": 3000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Chirudih (368788)",
+    "description": "ro unit plant"
+   },
+   {
+    "id": 121035257,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 300000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Arahara (368795)",
+    "description": "GRAM ARAHARA LUKUIYA ME HIRALAL MAHTO KE GHR KE SAMNE SOLAR JALMINAR ADHISTHAPAN"
+   },
+   {
+    "id": 122062944,
+    "plan": "Main Plan",
+    "name": "Organise Healthy Baby Show",
+    "status": "not_started",
+    "cost": 3000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Healthy baby show"
+   },
+   {
+    "id": 121432929,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Take Home Ration in Anganwadi",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "NATASYA YOJNA"
+   },
+   {
+    "id": 121039167,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM CHEPAKALA DALANDIH ME MANGAR MAHTO KE GHR SE SONA MAHTO KE GHR TK P C C PATH NIRMAN"
+   },
+   {
+    "id": 121039676,
+    "plan": "Main Plan",
+    "name": "Maintenance of Street Lights",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "CHEPAKALA PANCHAYT ANTARGAT KHRAB PADE STREET LIGHT KI MARAMMATI KARY"
+   },
+   {
+    "id": 121040536,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Gugra (368794)",
+    "description": "GRAM JUGRA KE PANDNAWATAND ME AMRIT GANJHU KE GHAR SE NADI TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 121225226,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 190000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Arahara (368795)",
+    "description": "GRAM ARAHARA LUKUIYA ME CHHATH GHAT NIRMAN"
+   },
+   {
+    "id": 121225467,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "GRAM CHEPAKALA PANCHAYT BHAWN KE SAMNECHABUTRA MARAMATTI"
+   },
+   {
+    "id": 121225930,
+    "plan": "Main Plan",
+    "name": "Construction and Maintenance of Children Park",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "GRAM HUDUWA KHELMAIDAN ME OPEN GYM KA INSTALATION."
+   },
+   {
+    "id": 121227695,
+    "plan": "Main Plan",
+    "name": "Converting abandoned borewells into water recharging structure/Borewell Recharge Pit/Dug Well Recharge/ Injection wells/Recharge wells",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Gugra (368794)",
+    "description": "GRAM JUGRA PANDNWATAND ME 3 ADAD SAMUDAYIK KUP MARRAMATI"
+   },
+   {
+    "id": 121224997,
+    "plan": "Main Plan",
+    "name": "Payment of professional fees for the services of contractual and outsourced personnel",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "CHEPAKALA PANCHAYAT ME KARYARAT ACCOUNTANT CUM COMPUTR OPERATOR AND JE KA MANDEY BHUGTAN"
+   },
+   {
+    "id": 121228193,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Hudua (368790)",
+    "description": "GRAM HUDUWA MAHESH MAHTO KE GHAR SE NARAYAN RAJWAR KE GHR TK NALI NIRMAN"
+   },
+   {
+    "id": 121230643,
+    "plan": "Main Plan",
+    "name": "Purchase of litter/ dustbin/ segregation bins to be fixed at public places",
+    "status": "ongoing",
+    "cost": 149000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "CHEPAKALA PANCHAYAT ANTARGAT SABHI SSARWJNIK STHLO PR DUSTBIN ADHISHTHAPAN"
+   },
+   {
+    "id": 121234172,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "not_started",
+    "cost": 18000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM CHEPAKALAN ME TIN ADAD SOIK PIT NIRMAN"
+   },
+   {
+    "id": 121241785,
+    "plan": "Main Plan",
+    "name": "Purchase of Sanitary Pad Dispenser",
+    "status": "not_started",
+    "cost": 31660,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Gugra (368794)",
+    "description": "SAMUDAYIK SWASHTHYA UPKENDRA JUGRA ME SANITARY PAD DISPOSAL EWAM VENDING MACHINE ADHIDHTHAPAN"
+   },
+   {
+    "id": 121243836,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 199256,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Arahara (368795)",
+    "description": "ARAHARA LUKUIYA ME HIRAMAN RANA KE GHR SE RAJESH MAHTO KE GHR TK PCC PATH NIRMAN"
+   },
+   {
+    "id": 121239105,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 3000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "AWAREMESS PROGRAM"
+   },
+   {
+    "id": 121239430,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 10000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "TRAINING"
+   },
+   {
+    "id": 121239752,
+    "plan": "Main Plan",
+    "name": "Campaigning on different healthy practices",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "HAND WASH CAMPAIGN"
+   },
+   {
+    "id": 121432037,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "AWARENESS ABOUT SANITATION"
+   },
+   {
+    "id": 121432331,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "mid day meal mdm"
+   },
+   {
+    "id": 121436604,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PM KRISHI YOJNA"
+   },
+   {
+    "id": 121433112,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - Child Marriage (Women and Child Development)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "BETI BACHAO BETI PADHAO AWARENESS"
+   },
+   {
+    "id": 121436975,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Sinchayee"
+   },
+   {
+    "id": 121433748,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP- Drug Abuse (Health and Nutrition)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "MBMMP PROGRANMME AWARENESS"
+   },
+   {
+    "id": 121428718,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for NSAP Widow pension",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "WIDOW PENSION AWARENESS KARYAKRM"
+   },
+   {
+    "id": 121429124,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for UJJWALA Gas connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "UJJWALA YOZNA"
+   },
+   {
+    "id": 121434710,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Deforestation (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PASHUDHAN YOJNA"
+   },
+   {
+    "id": 121434864,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "AWARENESS"
+   },
+   {
+    "id": 121429702,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PM KRISHI SINCHAYI YOJNA"
+   },
+   {
+    "id": 121429277,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for NSAP Widow pension",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "NSAP WIDOW"
+   },
+   {
+    "id": 121433545,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP- Drug Abuse (Health and Nutrition)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "HEALTH AWARENESS"
+   },
+   {
+    "id": 121434579,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Human Wildlife Conflict (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PM KRISHI"
+   },
+   {
+    "id": 121430965,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Staff nurses in health centres",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "TRAINIIG ON NHM"
+   },
+   {
+    "id": 121431500,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Staff nurses in health centres",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "TRAINING"
+   },
+   {
+    "id": 121431856,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP Issues related to sanitation (Health and nutrition)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SWACHH BHARAT MISSION AWARENESS"
+   },
+   {
+    "id": 121440348,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 120000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "AANGANBADI KENDRA HUDUWA ME SOLAR RUNNING WATER KA ADHISHTHAPAN"
+   },
+   {
+    "id": 121428912,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for PMAY",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "PM AWAS YOJNA"
+   },
+   {
+    "id": 121439448,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "not_started",
+    "cost": 16000,
+    "category": "Faecal Sludge Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Gugra (368794)",
+    "description": "GRAM JUGRA KE PAND ANWATAND ME DO ADAD SOAK PIT NIRMAN"
+   },
+   {
+    "id": 121441097,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 65000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM CHEPAKALA LUTUWA ME CHABUTRA NIRMAN"
+   },
+   {
+    "id": 121441790,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 63000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Hudua (368790)",
+    "description": "huduwa khel maidan me chabutra nirman"
+   },
+   {
+    "id": 120946904,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 300000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Gugra (368794)",
+    "description": "JUGRA LOHA PUL KE PAS KE SAMNE JALMINAR ADHISTHAPAN"
+   },
+   {
+    "id": 121439110,
+    "plan": "Main Plan",
+    "name": "Purchase of Sanitary Pad Dispenser",
+    "status": "ongoing",
+    "cost": 50000,
+    "category": "Menstrual Hygiene and Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Hudua (368790)",
+    "description": "AANGANBADI KENDRA HUDUWA ME SANITRY PAD DISPOSAL EWAM VENDING MACHINE ADHISHTHAPAN"
+   },
+   {
+    "id": 121226827,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Chepa Kalan (368792)",
+    "description": "GRAM PANCHAYT CHEPAKALA ANTARGAT KHRAB PADE JALMINARO KI MARAMATTI"
+   }
+  ]
+ }
+}

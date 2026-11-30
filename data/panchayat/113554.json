@@ -1,0 +1,1426 @@
+{
+ "lgd": 113554,
+ "name": "Bajha",
+ "block": "Katkamsandi",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3533,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T04:15:05",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 2060038.0,
+   "received": 1158799.0,
+   "spent": 3061984.0,
+   "unspent": 156853.0,
+   "untied": {
+    "received": 463520.0,
+    "spent": 1088834.0,
+    "unspent": 4536.0
+   },
+   "tied": {
+    "received": 695279.0,
+    "spent": 1973150.0,
+    "unspent": 152317.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 62778.0,
+   "received": 2361570.0,
+   "spent": 364310.0,
+   "unspent": 2060038.0,
+   "untied": {
+    "received": 944628.0,
+    "spent": 364310.0,
+    "unspent": 629850.0
+   },
+   "tied": {
+    "received": 1416942.0,
+    "spent": 0,
+    "unspent": 1430188.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 137947753,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 137954029,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 141908730,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM BAJHA ME ANIL RANA KE GHAR PASS SARWJANIK KUP MARAMATTI"
+   },
+   {
+    "id": 141912917,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 233587,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Harhad (368623)",
+    "description": "GRAM HARHAD ME MUKHY PATH SE BANGLI MEHTA KE GHAR TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 136666838,
+    "plan": "Main Plan",
+    "name": "Organizing Skill Training Program for Women & Adolescent Girls",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Skill Training Program for Women & Adolescent Girls"
+   },
+   {
+    "id": 136667701,
+    "plan": "Main Plan",
+    "name": "Oranizing Awareness campaign/ Developing IEC material for conducting Mahila Sabha",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing Awareness campaign/ Developing IEC material for conducting Mahila Sabha"
+   },
+   {
+    "id": 137969125,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 137972074,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 137996072,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 138004766,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 138009783,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 138013574,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 138001037,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups"
+   },
+   {
+    "id": 138007587,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 138048741,
+    "plan": "Main Plan",
+    "name": "Identify and facilitate housholds public offices, CBOs for electric connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Identify and facilitate housholds, public offices, CBOs for electric connection"
+   },
+   {
+    "id": 138126354,
+    "plan": "Main Plan",
+    "name": "Oranizing Training of Mid Wives on safe & institutional delivery",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing Training of Mid Wives on safe & institutional delivery"
+   },
+   {
+    "id": 138112647,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 138135811,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 138130730,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 138132748,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 141985601,
+    "plan": "Main Plan",
+    "name": "Bulk water charges",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "Bulk water charges"
+   },
+   {
+    "id": 138134234,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 141885852,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM BAJHA EWAM URIDIRI EWAM EDLA KE SARWJANIK ASTHALO ME RCC BENCH KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141892118,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Harhad (368623)",
+    "description": "GRAM HARHAD, HATKOUNA, SAKARJA, BANJHIA KE SARWJANIK ASTHALO ME RCC BENCH KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141893107,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Nachle (368624)",
+    "description": "GRAM NACHLE EWAM BOROGADA KE SARWJANIK ASHTHALO ME RCC BENCH KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141894744,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM PANCHAYAT BAJHA SARNA ASHTHAL SARWJANIK ASTHANO ME RCC BENCH KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141975684,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 183600,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM PANCHAYAT BAJHA ANTARGAT SABHI GRAM ME STREET LIGHT KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141986291,
+    "plan": "Main Plan",
+    "name": "Creation/Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "Creation/Construction of Recharge Pits/Rainwater Harvesting"
+   },
+   {
+    "id": 141987444,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of Water treatment plant",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "Operation and Maintenance of Water treatment plant"
+   },
+   {
+    "id": 141987742,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 141986726,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Edla (368612)",
+    "description": "Arrangement for water availability if current source become defunct/insufficient"
+   },
+   {
+    "id": 141986984,
+    "plan": "Main Plan",
+    "name": "Construction of community washing & bathing complex",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "Construction of community washing & bathing complex"
+   },
+   {
+    "id": 142110503,
+    "plan": "Main Plan",
+    "name": "Organizing awareness program / IEC Campaign on Menstrual Health and Hygiene",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Organizing awareness program / IEC Campaign on Menstrual Health and Hygiene"
+   },
+   {
+    "id": 142110353,
+    "plan": "Main Plan",
+    "name": "Oranizing awareness program to celebrate Village Health and Nutrition Days",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing awareness program to celebrate Village Health and Nutrition Days"
+   },
+   {
+    "id": 142110649,
+    "plan": "Main Plan",
+    "name": "Awareness Program/ Rallies/ Campaign on importance of education/ vocational / technical education",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Program/ Rallies/ Campaign on importance of education/ vocational / technical education"
+   },
+   {
+    "id": 141985970,
+    "plan": "Main Plan",
+    "name": "Cleaning / Repair of over-head tank",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Cleaning / Repair of over-head tank"
+   },
+   {
+    "id": 141986484,
+    "plan": "Main Plan",
+    "name": "Administrative expenses towards water supply system data entry cost account and audit, plan preparetion, cost of preparetion of GPDP",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "Administrative expenses towards water supply system data entry cost, account and audit, plan preparetion, cost of preparetion of GPDP"
+   },
+   {
+    "id": 141987248,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair of Hand Pump",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair of Hand Pump"
+   },
+   {
+    "id": 141906073,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 400000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Sakarja (368607)",
+    "description": "GRAM SAKARJA ME CHURAMAN KE GHAR SE DADI NALA TAK NALI NIRMAN"
+   },
+   {
+    "id": 141908277,
+    "plan": "Main Plan",
+    "name": "Arrangement for water availability if current source become defunct/insufficient",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM BAJHA ME DILIP KUMAR SINGH KE GHAR KE PASS SARWJANIK KUP MARAMATTI"
+   },
+   {
+    "id": 141914033,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 94945,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Sakarja (368607)",
+    "description": "GRAM SAKARJA ME CHABUTRA KA NIRMAN"
+   },
+   {
+    "id": 141981153,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "JE, ACCO KA MANDAY BHUGTAN"
+   },
+   {
+    "id": 141981415,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "not_started",
+    "cost": 5000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "AUDIT FEE BHUGTAN"
+   },
+   {
+    "id": 141894036,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 149000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Kharika (368611)",
+    "description": "GRAM KHARIKA EWAM DUMRI KE SARWJANIK ASHTHALO ME RCC BENCH KA ADHISHTHAPAN"
+   },
+   {
+    "id": 141907419,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Edla (368612)",
+    "description": "GRAM EDLA ANGANWADI KENDRA ME SOLAR HAND WASH KA NIRMAN"
+   },
+   {
+    "id": 142372624,
+    "plan": "Main Plan",
+    "name": "Procurement of machinery for solid waste management at community level for seggregation sheds",
+    "status": "not_started",
+    "cost": 350000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Nachle (368624)",
+    "description": "GRAM NACHLE ME DHULAI GHAT KA NIRMAN"
+   },
+   {
+    "id": 142372785,
+    "plan": "Main Plan",
+    "name": "Procurement of machinery for solid waste management at community level for seggregation sheds",
+    "status": "not_started",
+    "cost": 400000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Uridiri (368610)",
+    "description": "GRAM URIDIRI CHHATH GHAT PAR DHULAI GHAT KA NIRMAN"
+   },
+   {
+    "id": 142372943,
+    "plan": "Main Plan",
+    "name": "Procurement of machinery for solid waste management at community level for seggregation sheds",
+    "status": "not_started",
+    "cost": 375000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Banjhia (368615)",
+    "description": "GRAM BANJHIA ME CHHAT GHAT PAR DHULAI GHAT KA NIRMAN"
+   },
+   {
+    "id": 142373214,
+    "plan": "Main Plan",
+    "name": "Construction works relating to revival of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank/well",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Banjhia (368615)",
+    "description": "Construction works relating to revival of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank/well"
+   },
+   {
+    "id": 142373835,
+    "plan": "Main Plan",
+    "name": "Construction works relating to revival of traditional Ponds / Tanks/Tanka/Diggi/Gokatte/Water Tank/well",
+    "status": "not_started",
+    "cost": 400000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Dumri (368608)",
+    "description": "GRAM DUMARI ME LAKHAN BHOKTA KE SAMANE JALMINAR KA NIRMAN"
+   },
+   {
+    "id": 137981947,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 137998527,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 138025666,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 138140516,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 141987912,
+    "plan": "Main Plan",
+    "name": "Providing taps for drinking handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc.",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "Providing taps for drinking, handwashing and use in toilets in public institutions like schools, anganwadi centres, ashramshalas (tribal residential schools), health centres, GP buildings, public places like weekly haat/ bazar, mela ground, bus stand, playground/ sports complex, etc."
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 120916217,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Harhad (368623)",
+    "description": "GRAM HARHAD ME SAMUDAYAK BHAWAN ME CHAR DIWARI KA NIRMAN"
+   },
+   {
+    "id": 120916550,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Uridiri (368610)",
+    "description": "GRAM URIDIRI ME SAMU MAHTO KE GHAR SE DAYALI YADAV KE GHAR TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 120980007,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "GRAM EDLA ME SANDEEP KUMAR MEHTA KE GHAR PAS SARWAJANIK KUP MARAMATTI"
+   },
+   {
+    "id": 120980472,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "GRAM EDLA ME K V PRASAD MEHTA KE GHAR PAS SARWAJANIK KUP MARAMATTI"
+   },
+   {
+    "id": 120980678,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 50000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "GRAM SAKARJA ME RAMPRAVESH MAHTO KE GHAR PAS SARWAJANIK KUP MARAMATTI"
+   },
+   {
+    "id": 120982399,
+    "plan": "Main Plan",
+    "name": "Greywater management system",
+    "status": "ongoing",
+    "cost": 300000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Edla (368612)",
+    "description": "GRAM EDLA ME CHHATH GHAAT NALA ME DHULAI GHAT KA NIRMAN"
+   },
+   {
+    "id": 120979124,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM BAJHA PANCHAYAT BHAWAN ME SOLAR HAND WASH KA NIRMAN"
+   },
+   {
+    "id": 120981336,
+    "plan": "Main Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Uridiri (368610)",
+    "description": "GRAM URIDIRI ME SAMUDAYAK BHAWAN ME SOLAR HAND WASH KA NIRMAN"
+   },
+   {
+    "id": 120976596,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "ongoing",
+    "cost": 125000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Uridiri (368610)",
+    "description": "GRAM URIDIRI BHOGTA SARNA ASTHAL KE PAS CHABUTRA NIRMAN"
+   },
+   {
+    "id": 120979606,
+    "plan": "Main Plan",
+    "name": "Greywater management system",
+    "status": "ongoing",
+    "cost": 300000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Sakarja (368607)",
+    "description": "GRAM SAKARJA ME NAWA AAHAR ME DHULAI GHAT KA NIRMAN"
+   },
+   {
+    "id": 120917154,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "ongoing",
+    "cost": 475000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Sakarja (368607)",
+    "description": "GRAM SAKARJA ME AMBA NALA SE GANPAT BHOGTA KE GHAR TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 120979457,
+    "plan": "Main Plan",
+    "name": "Installation of RO unit for drinking water in AWC/ Schools",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Dumri (368608)",
+    "description": "GRAM SAKARJA DUMRI NPS VIDHYALAY ME RO WATER CUM COOLAR KA ADHISHTHAPAN"
+   },
+   {
+    "id": 121241081,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "ELECTRIC"
+   },
+   {
+    "id": 121279601,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- Equipment for existing sub-centres (medicines Syringes, BP apparatus)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SOCIAL ASSISTANCE PROGRAME"
+   },
+   {
+    "id": 121280070,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Street light",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PRADHAN MANTRI KRISHI SINCHAYEE YOJANA"
+   },
+   {
+    "id": 121280316,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Grain drying platform",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PRADHAN MANTRI UJJWALA YOJANA"
+   },
+   {
+    "id": 120977914,
+    "plan": "Main Plan",
+    "name": "Creation of soak pits for individual Household for onsite Grey Water Management",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM PANCHAYAT BAJHA ME 10 SOKHTA GADDA KA NIRMAN"
+   },
+   {
+    "id": 121279279,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Sand Filter Construction for wells recharge",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "NATIONAL HEALTH MISSION"
+   },
+   {
+    "id": 121279407,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Sand Filter Construction for wells recharge",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "NATIONAL RURAL LIVELIHOOD MISSION"
+   },
+   {
+    "id": 121279691,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Goods- Baby feeding rooms in public spaces",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PASHUDHAN SCHEME"
+   },
+   {
+    "id": 121279846,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Roads (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "POSHAN ABHIYAN"
+   },
+   {
+    "id": 121286875,
+    "plan": "Main Plan",
+    "name": "Wage/ Honorarium/ Remuneration to Staff",
+    "status": "ongoing",
+    "cost": 20000,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "",
+    "description": "HONORARIUM FOR JE AND ACCO FY 2025-26"
+   },
+   {
+    "id": 121287257,
+    "plan": "Main Plan",
+    "name": "Preparation of accounts auditing expenses, etc.",
+    "status": "not_started",
+    "cost": 5000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "Auditing Expenses"
+   },
+   {
+    "id": 121292303,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- Equipment for existing sub-centres (medicines Syringes, BP apparatus)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "National Social Assistance Programme (NSAP)"
+   },
+   {
+    "id": 121293652,
+    "plan": "Main Plan",
+    "name": "Drainage line for grey water",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Medical & Health Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Bajha (368606)",
+    "description": "own fund"
+   },
+   {
+    "id": 121276971,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "ayushman bhart"
+   },
+   {
+    "id": 121277597,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Check dams",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "BETI BACHAO BETI PADAO"
+   },
+   {
+    "id": 121277802,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Borewell/Ring well/Tube Well",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "DEENDAYAL UPADHYAYA GRAM JYOTI YOJANA"
+   },
+   {
+    "id": 121277947,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development - Construction of Pond/water Tank/Well",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "DEENDAYAL UPADHYAYA GRAMEEN KAUSHALYA YOJANA"
+   },
+   {
+    "id": 121278357,
+    "plan": "Main Plan",
+    "name": "VPRP Public Goods - Community toilet",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "JAL JEEVAN MISSION"
+   },
+   {
+    "id": 121278509,
+    "plan": "Main Plan",
+    "name": "VPRP Public Goods - Community toilet",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "JANANI SURAKHA YOJNA"
+   },
+   {
+    "id": 121278820,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Check dams",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MAHATMA GANDHI NATIONAL RURAL EMPLOYMENT GUARANTEE SCHEME"
+   },
+   {
+    "id": 121278928,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MATSAYA YOJNA"
+   },
+   {
+    "id": 121279050,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MID-DAY MEAL SCHEME"
+   },
+   {
+    "id": 121279220,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Construction of Recharge Pits/Rainwater Harvesting",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "NATIONAL BIOGAS AND MANURE MANAGEMENT PROGRAME"
+   },
+   {
+    "id": 121279932,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PRADHAN MANTRI AWAS YOJNA GRAMIN"
+   },
+   {
+    "id": 121280164,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PRADHAN MANTRI MATRU VANDANA YOJNA"
+   },
+   {
+    "id": 121280628,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Weaving centre",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SAMAGARA SHIKHA ABHIYAN"
+   },
+   {
+    "id": 121280758,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Handloom small scale units",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "SWACHH BHARAT MISSION GRAMIN"
+   },
+   {
+    "id": 121300919,
+    "plan": "Main Plan",
+    "name": "Amrit Sarovar/Pond/Farm Pond",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "amrit sarvar"
+   },
+   {
+    "id": 121301111,
+    "plan": "Main Plan",
+    "name": "Augmentation of existing sources of Drinking Water",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "Drinking water"
+   },
+   {
+    "id": 121301276,
+    "plan": "Main Plan",
+    "name": "Cleaning of over-head tank",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "cleaning of over head tank"
+   },
+   {
+    "id": 121301429,
+    "plan": "Main Plan",
+    "name": "Construction of Water treatment plant",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Medical & Health Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Borogara (368609)",
+    "description": "water treatment plant"
+   },
+   {
+    "id": 121301848,
+    "plan": "Main Plan",
+    "name": "Development of Water Bodies",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "water bodies"
+   },
+   {
+    "id": 121276784,
+    "plan": "Main Plan",
+    "name": "VPRP Resource Development -Sand Filter Construction for wells recharge",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Antoday anna yojna"
+   },
+   {
+    "id": 128035593,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Uridiri (368610)",
+    "description": "GRAM URIDIRI ANGANBARI KENDRA ME SOLAR HANDWASH NIRMAN"
+   },
+   {
+    "id": 128041611,
+    "plan": "Supplementary Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Drinking water"
+   },
+   {
+    "id": 128035536,
+    "plan": "Supplementary Plan",
+    "name": "Installation of Street Lights",
+    "status": "ongoing",
+    "cost": 145000,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "GRAM PANCHAYAT BAJHA ME 50 UNIT STREET LIGHT KA ADHISTHAPAN"
+   },
+   {
+    "id": 128035549,
+    "plan": "Supplementary Plan",
+    "name": "Construction/ Maintenance/ Upgradation of repairing of Play Ground/ Child friendly Park etc.",
+    "status": "ongoing",
+    "cost": 145000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Banjhia (368615)",
+    "description": "UTKARMIT MADHYA VIDHYALAY BANJHIYA ME OPEN GYM KA ADHISTHAPAN"
+   },
+   {
+    "id": 128035558,
+    "plan": "Supplementary Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "ongoing",
+    "cost": 200000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Bajha (368606)",
+    "description": "PANCHAYAT BHAWAN BAJHA KA RANG ROGAN KARYA"
+   }
+  ]
+ }
+}

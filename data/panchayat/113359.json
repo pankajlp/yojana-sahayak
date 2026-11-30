@@ -1,0 +1,2020 @@
+{
+ "lgd": 113359,
+ "name": "Barhi East",
+ "block": "Barhi",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3525,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T01:53:05",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 1662152.0,
+   "received": 1016077.0,
+   "spent": 2558254.0,
+   "unspent": 119975.0,
+   "untied": {
+    "received": 406431.0,
+    "spent": 713337.0,
+    "unspent": 107958.0
+   },
+   "tied": {
+    "received": 609646.0,
+    "spent": 1844917.0,
+    "unspent": 12017.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 36324.0,
+   "received": 2176268.0,
+   "spent": 550440.0,
+   "unspent": 1662152.0,
+   "untied": {
+    "received": 828246.0,
+    "spent": 425440.0,
+    "unspent": 414864.0
+   },
+   "tied": {
+    "received": 1348022.0,
+    "spent": 125000.0,
+    "unspent": 1247288.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 138914183,
+    "plan": "Main Plan",
+    "name": "Oraganizing Blood Donation Camp",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oraganizing Blood Donation Camp"
+   },
+   {
+    "id": 138915217,
+    "plan": "Main Plan",
+    "name": "Oranizing awareness program to celebrate Village Health and Nutrition Days",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oranizing awareness program to celebrate Village Health and Nutrition Days"
+   },
+   {
+    "id": 138927280,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "GOPAL RAM KE GHAR SE SHIVNANDAN RAVIDAS KE GHAR TAK NAALI MARAMMATI, SAFAI EVAM SLAB NIRMAN"
+   },
+   {
+    "id": 138928998,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "MURARI CHANDRAVANSI KE GHAR SE KASHI KESHRI KE GHAR TAK NAALI SAFAI EVAM SLAB NIRMAN"
+   },
+   {
+    "id": 137471019,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 137472514,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 140075984,
+    "plan": "Main Plan",
+    "name": "Oranizing awareness program to celebrate Village Health and Nutrition Days",
+    "status": "not_started",
+    "cost": 343706,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oranizing awareness program to celebrate Village Health and Nutrition Days"
+   },
+   {
+    "id": 139404735,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 274500,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "NEW COLONEY ME RAJKISHORE SINHA KE RATION DUKAN SE DR MAHADEO MEHTA KE GHAR TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 139425883,
+    "plan": "Main Plan",
+    "name": "Construction of GP Building Public Building/ community kitchen, Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets/public buildings/offices.",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "NEW COLONEY ME DUKAN KA NIRMAN"
+   },
+   {
+    "id": 139446859,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of lights/streetlights",
+    "status": "not_started",
+    "cost": 120000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "BARATAND ME AMBEDKAR PRATIMA KE PAAS HIGH MASK LIGHT MARAMMATI"
+   },
+   {
+    "id": 139437442,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "DHOBI TOLA ME PIPAL PED KE PAAS CHABUTRA NIRMAN"
+   },
+   {
+    "id": 139439624,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 120000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "BAHAUR KE GHAR KE PAAS CHABUTRA NIRMAN"
+   },
+   {
+    "id": 139473891,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 130000,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "SURYAMANDIR KE NAJDIK HIGH MASK LIGHT KA ADHISTHAPAN"
+   },
+   {
+    "id": 137461488,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 137466160,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 138908316,
+    "plan": "Main Plan",
+    "name": "Organizing awareness Progarm & IEC campaign on symptoms of Vector Borne Diseases (VBD)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organizing awareness Progarm & IEC campaign on symptoms of Vector Borne Diseases (VBD)"
+   },
+   {
+    "id": 138910070,
+    "plan": "Main Plan",
+    "name": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia"
+   },
+   {
+    "id": 138920914,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "RAJKARAN RAVIDAS KE GHAR SE PCC ROAD TAK NAALI EWAM SLAB NIRMAN"
+   },
+   {
+    "id": 137464218,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 137465016,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 137465560,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 137468350,
+    "plan": "Main Plan",
+    "name": "Oranizing Training of Mid Wives on safe & institutional delivery",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing Training of Mid Wives on safe & institutional delivery"
+   },
+   {
+    "id": 137468768,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 137479549,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137479903,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 140030233,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "AYUSHMAN BHARAT"
+   },
+   {
+    "id": 140034042,
+    "plan": "Main Plan",
+    "name": "Awareness generation on use of agriculture residue animal waste for composting, manuring and mulching",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness generation on use of agriculture residue, animal waste for composting, manuring and mulching"
+   },
+   {
+    "id": 140040216,
+    "plan": "Main Plan",
+    "name": "Oraganizing Blood Donation Camp",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "AYUSHMAN BHARAT"
+   },
+   {
+    "id": 138930697,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "UMESH DAS KE GHAR SE ANAND VARNWAL KE GHAR TAK NAALI EVAM SLAB NIRMAN"
+   },
+   {
+    "id": 137469521,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 137470151,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 137478096,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 140061190,
+    "plan": "Main Plan",
+    "name": "Organizing awareness Progarm & IEC campaign on symptoms of Vector Borne Diseases (VBD)",
+    "status": "not_started",
+    "cost": 25,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organizing awareness Progarm & IEC campaign on symptoms of Vector Borne Diseases (VBD)"
+   },
+   {
+    "id": 140061868,
+    "plan": "Main Plan",
+    "name": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organizing awareness Progarm & IEC campaign on symptoms of anaemia; vicious cycle of anaemia"
+   },
+   {
+    "id": 137481725,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137482079,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 138913488,
+    "plan": "Main Plan",
+    "name": "Oraganizing Blood Donation Camp",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oraganizing Blood Donation Camp"
+   },
+   {
+    "id": 137472101,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 137482930,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137483258,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137483633,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137461974,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 137466891,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 137467406,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible beneficiaries with appropriate schemes for agricultural produce storage structures for groups"
+   },
+   {
+    "id": 137467897,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 137470527,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 138925933,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 160000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "NH33 SE LEKAR SUDHIR RAVIDAS KE GHAR TAK NAALI EVAM SLAB NIRMAN"
+   },
+   {
+    "id": 138933532,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "MONU SINHA KE GHAR SE DIPAK GUPTA KE GHAR TAK NAALI PAR SLAB NIRMAN"
+   },
+   {
+    "id": 139396108,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of Bus Stand Shed Ghats Graveyard/ Cemetery/Crematorium",
+    "status": "not_started",
+    "cost": 181125,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "BARATAND ME SURYAMANDIR KE PAAS SHAMSHAN SHED NIRMAN"
+   },
+   {
+    "id": 137471738,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 137484216,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137484577,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137484876,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 138914666,
+    "plan": "Main Plan",
+    "name": "Oraginizing awareness camp/ program on significance of health & nutrition",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Oraginizing awareness camp/ program on significance of health & nutrition"
+   },
+   {
+    "id": 138915707,
+    "plan": "Main Plan",
+    "name": "Organize Mental Health Awareness Camps  & Development of IEC materials on Mental Health",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organize Mental Health Awareness Camps & Development of IEC materials on Mental Health"
+   },
+   {
+    "id": 138916226,
+    "plan": "Main Plan",
+    "name": "Organizing Awareness & IEC campaign on Health Schemes/ Program",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Organizing Awareness & IEC campaign on Health Schemes/ Program"
+   },
+   {
+    "id": 138917240,
+    "plan": "Main Plan",
+    "name": "Provision of Tele Medicine at GP Office/ Health Sub-Center",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Provision of Tele Medicine at GP Office/ Health Sub-Center"
+   },
+   {
+    "id": 139273070,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 114825,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "SURENDRA SINHA KE GHAR KE PICHE SE GURUDEO GUPTA KE GHAR TAK NAALI SAFAI EVAM SLAB NIRMAN"
+   },
+   {
+    "id": 142784654,
+    "plan": "Main Plan",
+    "name": "Oranizing awareness program to celebrate Village Health and Nutrition Days",
+    "status": "not_started",
+    "cost": 500000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "Oranizing awareness program to celebrate Village Health and Nutrition Days"
+   },
+   {
+    "id": 142784769,
+    "plan": "Main Plan",
+    "name": "Construction of Anganwadi Centres in convergence with VB-G RAM G",
+    "status": "not_started",
+    "cost": 500000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) –  Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Construction of Anganwadi Centres in convergence with VB-G RAM G"
+   },
+   {
+    "id": 137482545,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137483968,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 138696008,
+    "plan": "Main Plan",
+    "name": "Distribution of Mosquito nets",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Distribution of Mosquito nets"
+   },
+   {
+    "id": 138911772,
+    "plan": "Main Plan",
+    "name": "Identification and monitoring of pregnant and lactating mothers through awareness camp",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Identification and monitoring of pregnant and lactating mothers through awareness camp"
+   },
+   {
+    "id": 139480789,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 130325,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "DHOBI TOLA ME HIGH MASK LIGHT KA ADHISTHAPAN"
+   },
+   {
+    "id": 137471325,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 137473008,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 137473366,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 137473793,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 137475566,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS: Child rights & protection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Awareness Campaign on services of ICDS: Child rights & protection"
+   },
+   {
+    "id": 137476262,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137476782,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137477213,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137477528,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137477777,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137478400,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137478724,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137479189,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137480181,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137480720,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137481023,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 137481426,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 121570947,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "ongoing",
+    "cost": 100000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "baratand anaganbadi kendra 1 ke bagal me kharab pade jal minar ki maramatti"
+   },
+   {
+    "id": 122093944,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods-Culvert (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MAINTENANCE OF COMMNUNITY"
+   },
+   {
+    "id": 121189101,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Poverty allevation programme"
+   },
+   {
+    "id": 121189303,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench  black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Education"
+   },
+   {
+    "id": 121189552,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for welfare pensions under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Social welfare"
+   },
+   {
+    "id": 121189649,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Rural housing"
+   },
+   {
+    "id": 121189745,
+    "plan": "Main Plan",
+    "name": "Access to Maternal Benefits",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Women and child development"
+   },
+   {
+    "id": 121189957,
+    "plan": "Main Plan",
+    "name": "Empower of women and girls through training centre youth club women health & well being hub etc",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Women and Child development"
+   },
+   {
+    "id": 122094811,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Street light",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS STREET LIGHT"
+   },
+   {
+    "id": 121186582,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Poverty allevation programmes"
+   },
+   {
+    "id": 121186790,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for UJJWALA Gas connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Fuel and fodder"
+   },
+   {
+    "id": 121186920,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agriculture"
+   },
+   {
+    "id": 121187058,
+    "plan": "Main Plan",
+    "name": "VPRP: Resource Development -Agri bund under MNREGA",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agriculture"
+   },
+   {
+    "id": 121187137,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agriculture"
+   },
+   {
+    "id": 121187213,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of health card/ health insurance",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "health"
+   },
+   {
+    "id": 121187436,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Health"
+   },
+   {
+    "id": 121187536,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Education"
+   },
+   {
+    "id": 121187631,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Education"
+   },
+   {
+    "id": 121187821,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Women and chold development"
+   },
+   {
+    "id": 121188009,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "women and child development"
+   },
+   {
+    "id": 121188105,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Lack of safe fuel and firewood (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Fuel and fodder"
+   },
+   {
+    "id": 121188261,
+    "plan": "Main Plan",
+    "name": "Household Sanitation - Construction of IHHL for eligible HHs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Sanitation"
+   },
+   {
+    "id": 121188369,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods- Anganwadi Multi Unit Toilets construction (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Sanitation"
+   },
+   {
+    "id": 121188695,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Water Conservation"
+   },
+   {
+    "id": 121334152,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 70000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "anganbadi kendra 2 baratand ka chardiwari nirman"
+   },
+   {
+    "id": 121335031,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 70000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Prathamik Vidyalay Block Campus Ka Chardiwari Nirman"
+   },
+   {
+    "id": 121335527,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Panchayat Bhawan Barhi Purvi Ke Samne Jhandatolan chabutra and Paver Block ka Adhisthapan"
+   },
+   {
+    "id": 121336895,
+    "plan": "Main Plan",
+    "name": "Grey Water management- collection infrastructure/treatment and reuse infrastructure",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "gram panchayat barhi purvi antra gat vibhin sthano me kharab pade sarkari chapanalo ki marrammati"
+   },
+   {
+    "id": 121337024,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "sanjiv katariyar ke ghar se lekar ashok keshri ke dukan tak nali safai and slap nirman"
+   },
+   {
+    "id": 121337150,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "md sonu ke ghar se masko watch hazaribagh service road tak nali safai and slap nirman"
+   },
+   {
+    "id": 121337257,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 70000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "ajay dube ke ghar se umesh yadav ke ghar tak paver block path nirman"
+   },
+   {
+    "id": 121570346,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 120000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "new colony surya mandir me lage jal minar ki maramatti"
+   },
+   {
+    "id": 121570708,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 125000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "prathmik vidyalay block parishar me RO cheeld water purifier ka adhishthan"
+   },
+   {
+    "id": 121722410,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "RAJKARAN RAVIDAS KE GHAR SE PCC ROAD TAK SLAP SAHIT NALI NIRMAN"
+   },
+   {
+    "id": 121722529,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "BAKRI BAZAR SE MIDIL SCHOOL TAK NALI SAFAI AND SLAP NIRMAN"
+   },
+   {
+    "id": 121722731,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 210000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "BARHI PURVI SURYA MANDIR ME SAMUDAYIK VIVAH BHAWAN NIRMAN"
+   },
+   {
+    "id": 121722804,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "MD FAHIM KE GHAR SE MD SIKANDRA KE GHAR TAK PAVER BLOCK PATH NIRMAN"
+   },
+   {
+    "id": 121722938,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 60000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "GURUDEV GUPTA KE GHAR SE SHAILENDRA SINHA KE GHAR TAK NALI SAFAI AND MARAMMATI"
+   },
+   {
+    "id": 121749651,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Land",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "ANGANBADI KENDRA -1 BARATAND ME FAVER BLOCK KA ADHISTHAN"
+   },
+   {
+    "id": 121871988,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "DEENDAYAL UPADHYAYA GRAM JYOTI YOJANA"
+   },
+   {
+    "id": 121872431,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for UJJWALA Gas connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "PRADHAN MANTRI KRISHI SICHAYEE YOJANA"
+   },
+   {
+    "id": 121872687,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Lack of safe fuel and firewood (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "NATIONAL BIOGAS AND MANURE MANAGEMENT PROGRAMME"
+   },
+   {
+    "id": 121951313,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Agriculture"
+   },
+   {
+    "id": 121869523,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "DEENDAYAL UPADHYAYA GRAM JYOTI YOJANA"
+   },
+   {
+    "id": 121872548,
+    "plan": "Main Plan",
+    "name": "Awareness Progarm on symptoms of anaemia; vicious cycle of anaemia/malaria/phaleria and preventive measures/ other disease",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "JANANI SURAKHA YOJANA"
+   },
+   {
+    "id": 121987274,
+    "plan": "Main Plan",
+    "name": "Repairing and maintenance of roads",
+    "status": "not_started",
+    "cost": 1000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "OWN FUND"
+   },
+   {
+    "id": 121950908,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for NSAP Widow pension",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "social welfare"
+   },
+   {
+    "id": 121871243,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "DEENDAYAL UPADHYAYA GRAMEEN KAUSHALYA YOJANA"
+   },
+   {
+    "id": 121986444,
+    "plan": "Main Plan",
+    "name": "Operation and Maintenance of drinking/piped water supply system",
+    "status": "not_started",
+    "cost": 114645,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "",
+    "description": "gram barhi east antargat town hall me lage jalminar ki marammati"
+   },
+   {
+    "id": 122093042,
+    "plan": "Main Plan",
+    "name": "VPRP: Public services- Primary Processing Facility",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "POVERTY ALLEVATION PROGRAMME"
+   },
+   {
+    "id": 122094522,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Bharat Nirman Sewa Kendra Building (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOOD BHARAT NIRMAN SEWA KENDRA BUILDING"
+   },
+   {
+    "id": 122096497,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Bharat Nirman Sewa Kendra Building (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS BHARAT NIRMAN SEWA KENDRA BUILDING"
+   },
+   {
+    "id": 122097261,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Compound Wall for Government Schools (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS COMPOUND WALL FOR GOVERNMENT SCHOOL"
+   },
+   {
+    "id": 122097534,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Playground (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS PLAYGROUND"
+   },
+   {
+    "id": 122097698,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Fair Price Shop (PDS Shop)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS FAIR PRICE SHOP PDS SHOP"
+   },
+   {
+    "id": 122097799,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Goods- Baby feeding rooms in public spaces",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS BABY FEEDING ROOMS IN PUBLIC SPACES"
+   },
+   {
+    "id": 122091728,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods- Anganwadi Multi Unit Toilets construction (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOOD -ANGANWADI MULTI UNIT TOILETS CONTRUCTION"
+   },
+   {
+    "id": 122092490,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- SHG/ federation building (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "MAINTENANCE OF COMMUNITY SYSTEM"
+   },
+   {
+    "id": 122095138,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- Equipment for existing sub-centres (medicines Syringes, BP apparatus)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS EQUIPMENT FOR EXISTING SUB CENTRES"
+   },
+   {
+    "id": 122096140,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Cyclone Shelter construction (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS CYCLONE SHELTER CONSTRUCTION"
+   },
+   {
+    "id": 122097058,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Kitchen Shed Building-construction (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS KITCHEN SHED BUILDING CONSTRUCTION"
+   },
+   {
+    "id": 122098185,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods-Market/ haat bazaar (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "VPRP PUBLIC GOODS MARKET HAAT BAZAAR MGNREGA"
+   },
+   {
+    "id": 121722877,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "ongoing",
+    "cost": 180000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "DHANBAD ROAD MAHJID SE LEKAR SYAM PTRAKAR KE GHAR TAK PCC PATH NIRMAN"
+   },
+   {
+    "id": 127441911,
+    "plan": "Supplementary Plan",
+    "name": "Purchase of litter/ dustbin/ segregation bins to be fixed at public places",
+    "status": "ongoing",
+    "cost": 75000,
+    "category": "Plastic Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "GRAM PANCHAYAT BARHI EAST KE SARVJANIK STHANON PAR DUSTBIN KA ADHISTHAPAN"
+   },
+   {
+    "id": 127441892,
+    "plan": "Supplementary Plan",
+    "name": "Purchase of litter/ dustbin/ segregation bins to be fixed at public places",
+    "status": "ongoing",
+    "cost": 75000,
+    "category": "Plastic Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "GRAM PANCHAYAT BARHI EAST KE DHANBAD ROAD KE SARVJANIK STHANON PAR DUSTBIN ADHISTHAPAN"
+   },
+   {
+    "id": 127910400,
+    "plan": "Supplementary Plan",
+    "name": "Purchase/ installtion of various Equipments",
+    "status": "ongoing",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Prakhand parisar maidan me open gym ka adhisthapan"
+   },
+   {
+    "id": 127910802,
+    "plan": "Supplementary Plan",
+    "name": "Drainage Construction",
+    "status": "ongoing",
+    "cost": 74000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Bakri Bazar semiddle school tak nali safai aur slab nirman"
+   },
+   {
+    "id": 127910551,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 80000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Prakahnd parisar me sthit sports club me RO water cooler ka adhisthapan"
+   },
+   {
+    "id": 127910473,
+    "plan": "Supplementary Plan",
+    "name": "Procurement of Firefighting equipments",
+    "status": "ongoing",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Panchayat Bhawan aur gyan kendra bhawan me Tadit chalak ka adhisthapan"
+   },
+   {
+    "id": 127910504,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "ongoing",
+    "cost": 80000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Prakhand parisar me sthit vidyalay me RO water cooler ka adhisthapan"
+   },
+   {
+    "id": 127910317,
+    "plan": "Supplementary Plan",
+    "name": "Construction of Paver Block",
+    "status": "ongoing",
+    "cost": 80000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Panchayat Bhawan me CCTV camera ka adhisthapan"
+   },
+   {
+    "id": 127910573,
+    "plan": "Supplementary Plan",
+    "name": "Creation of a new source of drinking water",
+    "status": "not_started",
+    "cost": 80000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Barhi (Ct) (368007)",
+    "description": "Gram Panchayat barhi east me kharab pade jalminar ki marramati"
+   }
+  ]
+ }
+}

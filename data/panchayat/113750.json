@@ -1,0 +1,1862 @@
+{
+ "lgd": 113750,
+ "name": "Oriya",
+ "block": "Sadar",
+ "district": "Hazaribagh",
+ "districtCode": 291,
+ "blockCode": 3539,
+ "state": "Jharkhand",
+ "fetchedAt": "2026-10-17T05:06:09",
+ "sources": {
+  "money": "https://egramswaraj.gov.in/RecExpReportNew.do",
+  "works": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do"
+ },
+ "money": {
+  "2026-2027": {
+   "scheme": "XV Finance Commission",
+   "opening": 1713584.0,
+   "received": 1025984.0,
+   "spent": 2405561.0,
+   "unspent": 334007.0,
+   "untied": {
+    "received": 410393.0,
+    "spent": 892900.0,
+    "unspent": 9603.0
+   },
+   "tied": {
+    "received": 615591.0,
+    "spent": 1512661.0,
+    "unspent": 324404.0
+   }
+  },
+  "2025-2026": {
+   "scheme": "XV Finance Commission",
+   "opening": 161564.0,
+   "received": 2127110.0,
+   "spent": 575090.0,
+   "unspent": 1713584.0,
+   "untied": {
+    "received": 872624.0,
+    "spent": 386300.0,
+    "unspent": 492110.0
+   },
+   "tied": {
+    "received": 1254486.0,
+    "spent": 188790.0,
+    "unspent": 1221474.0
+   }
+  }
+ },
+ "works": {
+  "2026-27": [
+   {
+    "id": 141575556,
+    "plan": "Main Plan",
+    "name": "Construction of community washing & bathing complex",
+    "status": "not_started",
+    "cost": 100000,
+    "category": "Sanitation & Sewerage Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA HARIJAN MUHALA HATHALI TALAB PAR BARGAD PAD KE NICHE CHANGING ROOM KA NIRMAN"
+   },
+   {
+    "id": 141588671,
+    "plan": "Main Plan",
+    "name": "Preparation of accounts auditing expenses, etc.",
+    "status": "not_started",
+    "cost": 20000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "PYANCHAT ME PRASASNIK VAIVAI"
+   },
+   {
+    "id": 141240857,
+    "plan": "Main Plan",
+    "name": "Facilitate provision of Ujjwala LPG gas connections for eligible households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate provision of Ujjwala LPG gas connections for eligible households"
+   },
+   {
+    "id": 141246561,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 141277106,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141278609,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141284665,
+    "plan": "Main Plan",
+    "name": "Enrolment drive in School/ Technical Educational Institute;  Tracking of the drop out children",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Enrolment drive in School/ Technical Educational Institute; Tracking of the drop out children"
+   },
+   {
+    "id": 141429368,
+    "plan": "Main Plan",
+    "name": "Identify and facilitate housholds public offices, CBOs for electric connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Identify and facilitate housholds, public offices, CBOs for electric connection"
+   },
+   {
+    "id": 141431042,
+    "plan": "Main Plan",
+    "name": "Demands for farmer welfare under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demands for farmer welfare under State specific scheme"
+   },
+   {
+    "id": 141434263,
+    "plan": "Main Plan",
+    "name": "Oraganizing Awareness Camp/Program on  Maternal Health Program",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oraganizing Awareness Camp/Program on Maternal Health Program"
+   },
+   {
+    "id": 142371520,
+    "plan": "Main Plan",
+    "name": "Construction of Anganwadi Centres in convergence with VB-G RAM G",
+    "status": "not_started",
+    "cost": 249000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) –  Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Construction of Anganwadi Centres in convergence with VB-G RAM G"
+   },
+   {
+    "id": 142371657,
+    "plan": "Main Plan",
+    "name": "Instalation of CCTV for safety & security of women & girl children",
+    "status": "not_started",
+    "cost": 240000,
+    "category": "Audio Visual Equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Instalation of CCTV for safety & security of women & girl children"
+   },
+   {
+    "id": 141255774,
+    "plan": "Main Plan",
+    "name": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Support in Production of bio fertiliser/ organic manure/ Vermi compost etc."
+   },
+   {
+    "id": 141283001,
+    "plan": "Main Plan",
+    "name": "Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Mid day meal provisions"
+   },
+   {
+    "id": 141234415,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 141252750,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 141251978,
+    "plan": "Main Plan",
+    "name": "Facilitation/provision of skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitation/provision of skill development training"
+   },
+   {
+    "id": 141421244,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Weighing machine distribution in AWC"
+   },
+   {
+    "id": 141423705,
+    "plan": "Main Plan",
+    "name": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Orientation for water user and community groups (Water Budgeting/Jal Chaupal, presentation of Jal Seva Ankalan Report every year), awareness generation for use of water-efficient fixtures for taps and showerheads, judicious use of drinking water, and celebration of Lok Jal Utsav/IEC activities."
+   },
+   {
+    "id": 141431712,
+    "plan": "Main Plan",
+    "name": "Inclusion of name in the list for State specific scheme for rural housing",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Inclusion of name in the list for State specific scheme for rural housing"
+   },
+   {
+    "id": 141433358,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 141480582,
+    "plan": "Main Plan",
+    "name": "Install Solar panels for drinking water supply system to minimize electricity charges",
+    "status": "not_started",
+    "cost": 250000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "GRAM BIRBIR ME KEDAR RAM KE GHAR PASS SOLAR JALMINAR AADHISTHAPAN"
+   },
+   {
+    "id": 141483640,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA ME MASJID MUHALA SE RIYAJUL KE GHAR SE TAHIR MIYA KE GHR TK PAKKI NALI DHAKAN SAHIT"
+   },
+   {
+    "id": 141424602,
+    "plan": "Main Plan",
+    "name": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Construction of Individual Hosehold Latrines (IHHL) for eligible Households"
+   },
+   {
+    "id": 141519272,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA KE SURENDAR RAM KE GHR SE HATHLI TALAB TAK PAKKI NALI NIRMAN"
+   },
+   {
+    "id": 141522040,
+    "plan": "Main Plan",
+    "name": "Creation repair and maintenance of Drainage line for grey water",
+    "status": "not_started",
+    "cost": 450000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA ME KHODI AAHAR SE SURENDER RAM KE GHARTAK PAKKI NALI NIRMAN GHAR PASS DHAKAN SAHIT NALI"
+   },
+   {
+    "id": 141556327,
+    "plan": "Main Plan",
+    "name": "Honorarium/professional fees/service charges to operator/Nal Jal Mitra managing PWS system training of Nal Jal Mitra, water testing women, lab charges, contractual staff engaged in O&M of PWS, SHG for maintaining accounts and collection of user charges.",
+    "status": "not_started",
+    "cost": 150000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "GRAM ORIYA ME PYANCHAT DURA NIRMIT SOLAR JAL MINARO KI MARMATI"
+   },
+   {
+    "id": 141563510,
+    "plan": "Main Plan",
+    "name": "Construction of Roads culverts, bridges, ferries, waterways, and other means of communication",
+    "status": "not_started",
+    "cost": 225000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA KE SHREE KULDEEP RAM KE GHAR SE VISESWAR PASWAN KE GHAR TK P C C PATH NIRMAN"
+   },
+   {
+    "id": 141633958,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 141664344,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Blocks for Better Roads culverts, bridges, ferries, waterways, and other means of communication and Public Spaces.",
+    "status": "not_started",
+    "cost": 52640,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA KE GOBIND RAM KE GHAR SE PRAYAG PASWAN KE GHAR TAK PAVER BLOCKS KA PATH NIRMAN"
+   },
+   {
+    "id": 141279984,
+    "plan": "Main Plan",
+    "name": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organizing Camp for inclusion of name in the list of health card/ health insurance at GP Level"
+   },
+   {
+    "id": 141422409,
+    "plan": "Main Plan",
+    "name": "Demonstration & Distribution of Supplementary Nutritious food",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Demonstration & Distribution of Supplementary Nutritious food"
+   },
+   {
+    "id": 141671717,
+    "plan": "Main Plan",
+    "name": "Procurement of Computer Printer, UPS, etc.",
+    "status": "not_started",
+    "cost": 97460,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "PYANCHAT BHWAN KE LIYE UPASKER"
+   },
+   {
+    "id": 141559123,
+    "plan": "Main Plan",
+    "name": "Protection of drinking water source",
+    "status": "not_started",
+    "cost": 138230,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Tied)"
+    ],
+    "location": "",
+    "description": "GRAM ORIYA ME KHRAB PADE CHAPAKALO KI MARMATI"
+   },
+   {
+    "id": 141567942,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgaradation of Retaining Walls/ Fences",
+    "status": "not_started",
+    "cost": 450000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "GRAM ORIYA MADHYA VIDYALAY SCHOOL ME PURAB SE PASSCHIM TRAF 100 BOUNDARY LOHE KA KANTEDAR ANGAL AWAM BADA GATE KA NIRMAN"
+   },
+   {
+    "id": 141579227,
+    "plan": "Main Plan",
+    "name": "Installation of lights/streetlights",
+    "status": "not_started",
+    "cost": 218230,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515) Oreya (368496)",
+    "description": "GRAM ORIYA AWAM GRAM BIRBIR KE SABHI BIJLI KHAMBHO PR streetlights KA ADHISTHAPAN"
+   },
+   {
+    "id": 141598910,
+    "plan": "Main Plan",
+    "name": "Construction of Baby feeding rooms in public spaces",
+    "status": "not_started",
+    "cost": 225000,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "GRAM ORIYA ME PYANCHAT BHWAN KE BAGAL ME MAHILA SAD NIRMAN"
+   },
+   {
+    "id": 141632766,
+    "plan": "Main Plan",
+    "name": "Organise career counselling camps to promote self-employment opportunities at the GP level",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Organise career counselling camps to promote self-employment opportunities at the GP level"
+   },
+   {
+    "id": 141636734,
+    "plan": "Main Plan",
+    "name": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate linkage of eligible benficaries with appropriate schemes for agricultural bunding works"
+   },
+   {
+    "id": 141638241,
+    "plan": "Main Plan",
+    "name": "Providing educational support for School-going Children (books uniforms, scholarships etc)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Providing educational support for School-going Children (books, uniforms, scholarships etc)"
+   },
+   {
+    "id": 141674707,
+    "plan": "Main Plan",
+    "name": "Procurement of Computer Printer, UPS, etc.",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Procurement of Computer, Printer, UPS, etc."
+   },
+   {
+    "id": 137629205,
+    "plan": "Main Plan",
+    "name": "Admin expenses towards sanitation and SLWM data entry cost, accounting, preparation of project reports/technical plans for community sanitation and SLWM projects, GPDP preparation cost.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "Admin expenses towards sanitation and SLWM, data entry cost, accounting, preparation of project reports/technical plans for community sanitation and SLWM projects, GPDP preparation cost."
+   },
+   {
+    "id": 137629681,
+    "plan": "Main Plan",
+    "name": "Oranizing Awareness campaign/ Developing IEC material for conducting Mahila Sabha",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Oranizing Awareness campaign/ Developing IEC material for conducting Mahila Sabha"
+   },
+   {
+    "id": 141236173,
+    "plan": "Main Plan",
+    "name": "Facilitate demand based employment",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "Facilitate demand based employment"
+   },
+   {
+    "id": 141679301,
+    "plan": "Main Plan",
+    "name": "Upgradation of Public Health Centers at GP",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Medical & Health Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Upgradation of Public Health Centers at GP"
+   },
+   {
+    "id": 141680033,
+    "plan": "Main Plan",
+    "name": "Support to Handloom small scale units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Support to Handloom small scale units"
+   },
+   {
+    "id": 141681244,
+    "plan": "Main Plan",
+    "name": "Procurement/Installation of Tubewell",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Water Sources & Structures",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement/Installation of Tubewell"
+   },
+   {
+    "id": 141681576,
+    "plan": "Main Plan",
+    "name": "Procurement of equiptments for Health: ambulance refrigerator, other medical equipments",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Medical Supplies",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement of equiptments for Health: ambulance, refrigerator, other medical equipments"
+   },
+   {
+    "id": 141682093,
+    "plan": "Main Plan",
+    "name": "Construction of Bus Stand Shed Ghats Graveyard/ Cemetery/crematorium",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Construction of Bus Stand Shed, Ghats Graveyard/ Cemetery/crematorium"
+   },
+   {
+    "id": 141682423,
+    "plan": "Main Plan",
+    "name": "Procurement of Tarpaulin Utensils, etc. for Community Hall",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement of Tarpaulin, Utensils, etc. for Community Hall"
+   },
+   {
+    "id": 141679714,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Training/ Awarness creation/ IEC/ Poster banner Wall writing, Wall painting, etc."
+   },
+   {
+    "id": 141680328,
+    "plan": "Main Plan",
+    "name": "Procurement/installation of sanitary pad vending machines and incinerators in public buildings (schools health centres, GP building etc).",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Menstrual Hygiene and Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement/installation of sanitary pad vending machines and incinerators in public buildings (schools, health centres, GP building etc)."
+   },
+   {
+    "id": 141680596,
+    "plan": "Main Plan",
+    "name": "Procurement/Installationof furniture for school - (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Furnitures, Fixtures, Fittings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement/Installationof furniture for school - (Desk, bench , black boards)"
+   },
+   {
+    "id": 141680899,
+    "plan": "Main Plan",
+    "name": "Procurement/Installation of solar power systems in public buildings/office.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Plant & Machinery",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement/Installation of solar power systems in public buildings/office."
+   },
+   {
+    "id": 141681838,
+    "plan": "Main Plan",
+    "name": "Procurement of equiptments for Health: ambulance refrigerator, other medical equipments",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Medical Supplies",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Procurement of equiptments for Health: ambulance, refrigerator, other medical equipments"
+   },
+   {
+    "id": 141685958,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of Tubewell",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of Tubewell"
+   },
+   {
+    "id": 141686248,
+    "plan": "Main Plan",
+    "name": "Maintenance/Repair/Upgradation of ramps with handrails in public buildings",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Maintenance/Repair/Upgradation of ramps with handrails in public buildings"
+   },
+   {
+    "id": 141683502,
+    "plan": "Main Plan",
+    "name": "Procurement of Firefighting equipments",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Birbir (368515)",
+    "description": "Procurement of Firefighting equipments"
+   },
+   {
+    "id": 141683933,
+    "plan": "Main Plan",
+    "name": "Procurement of Feed Mill",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "Procurement of Feed Mill"
+   },
+   {
+    "id": 141684190,
+    "plan": "Main Plan",
+    "name": "Procurement of Diesel and Petrol for Tractor Generator, Office vehicles etc.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "XVI Finance Commission – Basic Grant(Untied)"
+    ],
+    "location": "",
+    "description": "Procurement of Diesel and Petrol for Tractor, Generator, Office vehicles etc."
+   }
+  ],
+  "2025-26": [
+   {
+    "id": 121397312,
+    "plan": "Main Plan",
+    "name": "Greywater management system",
+    "status": "ongoing",
+    "cost": 99500,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke aangan badhi kendra 4 me hand wash ka adhisthapan"
+   },
+   {
+    "id": 121318658,
+    "plan": "Main Plan",
+    "name": "Creation of community compost/ soak pits for a group of Households",
+    "status": "ongoing",
+    "cost": 108000,
+    "category": "Solid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke sabhi wardo me ek ek sokhta gadha ka nirman"
+   },
+   {
+    "id": 121317694,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya me khhodi ahara se surenndra ram ke ghar tak paki nali ka nirman"
+   },
+   {
+    "id": 121307733,
+    "plan": "Main Plan",
+    "name": "Pipeline connection for water supply",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "drinking"
+   },
+   {
+    "id": 121401644,
+    "plan": "Main Plan",
+    "name": "Chlorinization of drinking water source",
+    "status": "ongoing",
+    "cost": 99500,
+    "category": "Grey water management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke aangan badhi kendra 3 me hand wash ka adhisthapan"
+   },
+   {
+    "id": 120894621,
+    "plan": "Main Plan",
+    "name": "Construction of roads",
+    "status": "ongoing",
+    "cost": 300000,
+    "category": "Roads, Bridges & Culverts",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke raju saw ke ghar se kishori yadav ke ghar tak pcc aur krishna saw ke ghar ke pass chota sa puliya nirman"
+   },
+   {
+    "id": 120796931,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Street light",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "PUBLIC GOODS STREET LIGHT"
+   },
+   {
+    "id": 120802671,
+    "plan": "Main Plan",
+    "name": "VPRP - SDP :Lack of safe fuel and firewood (Environment related)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 120802826,
+    "plan": "Main Plan",
+    "name": "Household Sanitation - Construction of IHHL for eligible HHs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram savha"
+   },
+   {
+    "id": 120803020,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Fair Price Shop (PDS Shop)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "pds shop in gp"
+   },
+   {
+    "id": 120803200,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 120803119,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Drinking water facilities",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "water"
+   },
+   {
+    "id": 120803275,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 120803347,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for welfare pensions under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "state awerness"
+   },
+   {
+    "id": 120803441,
+    "plan": "Main Plan",
+    "name": "VPRP- Demands for rural housing under State specific scheme",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "house"
+   },
+   {
+    "id": 120803499,
+    "plan": "Main Plan",
+    "name": "Access to Maternal Benefits",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 120800472,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill dev"
+   },
+   {
+    "id": 120800649,
+    "plan": "Main Plan",
+    "name": "VPRP- Demand for Saubhagya electricity connection",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "electric"
+   },
+   {
+    "id": 120800944,
+    "plan": "Main Plan",
+    "name": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "manrega"
+   },
+   {
+    "id": 120801521,
+    "plan": "Main Plan",
+    "name": "VPRP-Public Goods-Agri produce storage building for groups (MNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 120801674,
+    "plan": "Main Plan",
+    "name": "Camp for inclusion of name in the list of health card/ health insurance",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "insurance"
+   },
+   {
+    "id": 120801792,
+    "plan": "Main Plan",
+    "name": "Training of Mid-wives (MW) on safe delivery",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awerness"
+   },
+   {
+    "id": 120801880,
+    "plan": "Main Plan",
+    "name": "VPRP-Demand for Health Card",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "health card"
+   },
+   {
+    "id": 120801982,
+    "plan": "Main Plan",
+    "name": "VPRP- Public Services- Mid day meal provisions",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "mid day mil"
+   },
+   {
+    "id": 120802197,
+    "plan": "Main Plan",
+    "name": "Awareness Campaign on services of ICDS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 120802336,
+    "plan": "Main Plan",
+    "name": "Weighing machine distribution in AWC",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Beneficiary Oriented Programmes",
+    "type": "Beneficiary Oriented Programmes",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 120891499,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 200000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya mr kanihiya saw ke ghar se kishori saw de ghar tak pakki nali ka nirman aur krishna saw ke ghar ke pass ek choti puliya ka nirman"
+   },
+   {
+    "id": 120891853,
+    "plan": "Main Plan",
+    "name": "Drainage Construction",
+    "status": "not_started",
+    "cost": 95588,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke deva rana ke ghar se md tahir ke ghar rak pakki nali ka nirman"
+   },
+   {
+    "id": 120937918,
+    "plan": "Main Plan",
+    "name": "Skill development training",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "skill dev"
+   },
+   {
+    "id": 120894742,
+    "plan": "Main Plan",
+    "name": "Construction of Retaining Walls/ Fencing Work",
+    "status": "ongoing",
+    "cost": 220784,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke panchyat sachiwaylay ke charo tarf boundry ka nirman"
+   },
+   {
+    "id": 121087673,
+    "plan": "Main Plan",
+    "name": "Training/ Awarness creation/ IEC/ Poster banner Wall writing Wall painting, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "awarness program"
+   },
+   {
+    "id": 121087746,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Sanitation",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "waste disposal"
+   },
+   {
+    "id": 121087860,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "panchyat bhawan"
+   },
+   {
+    "id": 121087821,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- Equipment for existing sub-centres (medicines Syringes, BP apparatus)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "near up sowasth kendra"
+   },
+   {
+    "id": 121296925,
+    "plan": "Main Plan",
+    "name": "Construction of Paver Block",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "land paver block"
+   },
+   {
+    "id": 120802074,
+    "plan": "Main Plan",
+    "name": "VPRP: SDP - School Drop Outs",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "gram sabha"
+   },
+   {
+    "id": 121297287,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "chhath ghat"
+   },
+   {
+    "id": 121298248,
+    "plan": "Main Plan",
+    "name": "Electric connection",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "rural electrification"
+   },
+   {
+    "id": 121298578,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "health"
+   },
+   {
+    "id": 121296473,
+    "plan": "Main Plan",
+    "name": "Co-Location of CSC",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "csc lo"
+   },
+   {
+    "id": 121297788,
+    "plan": "Main Plan",
+    "name": "Construction of Store Room in GP Bhawan",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "stor room"
+   },
+   {
+    "id": 121304799,
+    "plan": "Main Plan",
+    "name": "Preparation of Kitchen Garden/ Nutrition Garden",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrical Installation and Equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "kitchen"
+   },
+   {
+    "id": 121305032,
+    "plan": "Main Plan",
+    "name": "Procurement of Firefighting equipments",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrical Installation and Equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "firefighting"
+   },
+   {
+    "id": 121305256,
+    "plan": "Main Plan",
+    "name": "Procurement of Refrigerator",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "refrigerator"
+   },
+   {
+    "id": 121298932,
+    "plan": "Main Plan",
+    "name": "Procurement of Computer Printer, UPS, etc.",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "printer"
+   },
+   {
+    "id": 121303936,
+    "plan": "Main Plan",
+    "name": "Construction/ Establishment of Libraray (Books Journals and Periodicals)/ Installation Audio Visual aid",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Library books and Journals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "libraries"
+   },
+   {
+    "id": 121299891,
+    "plan": "Main Plan",
+    "name": "VPRP : Public Goods-Kitchen Shed Building-repair and maintenance (MGNREGA)",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "paradhan mantri"
+   },
+   {
+    "id": 121305611,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- School furniture (Desk bench , black boards)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "school furniture"
+   },
+   {
+    "id": 121300205,
+    "plan": "Main Plan",
+    "name": "Construction/ Upgradation/ Maintenance of Child Friendly toilets with urinal for Boys and Girls",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "child frindly"
+   },
+   {
+    "id": 121305889,
+    "plan": "Main Plan",
+    "name": "VPRP:Public Goods- SHG/ federation building (MGNREGA)",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "community"
+   },
+   {
+    "id": 121315103,
+    "plan": "Main Plan",
+    "name": "Water purification system that wastes less water",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya shiv mandir me ro ka adhisthaapan"
+   },
+   {
+    "id": 121297535,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of repairing of Play Ground/ Child friendly Park etc.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "community;"
+   },
+   {
+    "id": 121307048,
+    "plan": "Main Plan",
+    "name": "Construction/Maintenance/Upgradation of Building Hall, Community Centre, Boundary wall, Flooring, doors, window, fixtures etc of Community Assets",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Electrification",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "maintenance"
+   },
+   {
+    "id": 121301756,
+    "plan": "Main Plan",
+    "name": "Electric connection",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "rural"
+   },
+   {
+    "id": 121302049,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "health"
+   },
+   {
+    "id": 121306308,
+    "plan": "Main Plan",
+    "name": "Procurement of Weighing Machine",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "weighing"
+   },
+   {
+    "id": 121302330,
+    "plan": "Main Plan",
+    "name": "Disposal of waste products/ Waste Disposal units",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "sanitaion"
+   },
+   {
+    "id": 121302561,
+    "plan": "Main Plan",
+    "name": "Construction of Water treatment plant",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "water"
+   },
+   {
+    "id": 121299385,
+    "plan": "Main Plan",
+    "name": "VPRP: Public Goods- Facilitation / common centres for Producer groups",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "facilitation"
+   },
+   {
+    "id": 121302814,
+    "plan": "Main Plan",
+    "name": "Maintenance of Sports Equipments",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "child dev"
+   },
+   {
+    "id": 121303034,
+    "plan": "Main Plan",
+    "name": "Installation of Biometric/ IRIS/ Webcam/CCTV",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Computers and peripherals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "web cam"
+   },
+   {
+    "id": 121303441,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Buildings",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "cemetery"
+   },
+   {
+    "id": 121304302,
+    "plan": "Main Plan",
+    "name": "Installation of Information Board",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Office Equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "information"
+   },
+   {
+    "id": 121304522,
+    "plan": "Main Plan",
+    "name": "Maintenance of school buildings",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "education"
+   },
+   {
+    "id": 121306895,
+    "plan": "Main Plan",
+    "name": "Construction of RAMPS",
+    "status": "not_started",
+    "cost": 0,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [],
+    "location": "",
+    "description": "ramps"
+   },
+   {
+    "id": 121307350,
+    "plan": "Main Plan",
+    "name": "Construction/ Establishment of Libraray (Books Journals and Periodicals)/ Installation Audio Visual aid",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Library books and Journals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "books"
+   },
+   {
+    "id": 121306079,
+    "plan": "Main Plan",
+    "name": "Procurement of Diesel and Petrol for Tractor Generator, Office vehicles etc.",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "generator"
+   },
+   {
+    "id": 121330627,
+    "plan": "Main Plan",
+    "name": "Construction/ Establishment of Libraray (Books Journals and Periodicals)/ Installation Audio Visual aid",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Library books and Journals",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Oreya (368496)",
+    "description": "pan copy buy"
+   },
+   {
+    "id": 121331249,
+    "plan": "Main Plan",
+    "name": "Drinking water facilities/ Installation of RO/ Water Filter",
+    "status": "not_started",
+    "cost": 100,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "nal k akharidari"
+   },
+   {
+    "id": 121307958,
+    "plan": "Main Plan",
+    "name": "Green Fencing and Plantation",
+    "status": "not_started",
+    "cost": 1,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "Birbir (368515)",
+    "description": "plantation"
+   },
+   {
+    "id": 121332463,
+    "plan": "Main Plan",
+    "name": "Water Supply to villages",
+    "status": "ongoing",
+    "cost": 120000,
+    "category": "Drinking water supply structure",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke khhrab chapanalo ka maramati"
+   },
+   {
+    "id": 121399362,
+    "plan": "Main Plan",
+    "name": "Purchase of Sanitary Pad Dispenser",
+    "status": "not_started",
+    "cost": 12000,
+    "category": "Movable Sanitation Asset",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke upswasth kendra and rajkiye madhiya vidyala oriya me bhasmak yantra ka adhisthapan"
+   },
+   {
+    "id": 121398217,
+    "plan": "Main Plan",
+    "name": "Construction/ Maintenance/ Upgradation of Bus Stand Shed Ghats Graveyard/ Cemetery",
+    "status": "not_started",
+    "cost": 300000,
+    "category": "Recreational Facilities",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Basic Grant (untied)"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke joda talab me chhath ghat ka nirman"
+   },
+   {
+    "id": 121386975,
+    "plan": "Main Plan",
+    "name": "Connecting septic tanks with soak pits",
+    "status": "not_started",
+    "cost": 12000,
+    "category": "Liquid Waste Management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Birbir (368515)",
+    "description": "sabhi wardo me sokhta ka nirman"
+   },
+   {
+    "id": 121392305,
+    "plan": "Main Plan",
+    "name": "BharatNet Wifi Facility/ Internet / Telephone",
+    "status": "not_started",
+    "cost": 2000,
+    "category": "Community Works",
+    "type": "Community Works",
+    "funds": [
+     "Own Funds – Own Funds"
+    ],
+    "location": "",
+    "description": "internet facilites"
+   },
+   {
+    "id": 121401354,
+    "plan": "Main Plan",
+    "name": "Chlorinization of drinking water source",
+    "status": "ongoing",
+    "cost": 99500,
+    "category": "Grey water management",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke aangan badhi kendra 2 me hand wash ka adhisthapan"
+   },
+   {
+    "id": 121315488,
+    "plan": "Main Plan",
+    "name": "Water purification system that wastes less water",
+    "status": "ongoing",
+    "cost": 150000,
+    "category": "Drinking water supply equipment",
+    "type": "Community Works",
+    "funds": [
+     "XV Finance Commission – Tied Grant"
+    ],
+    "location": "Oreya (368496)",
+    "description": "gram oriya ke madhya vidyala me ro ka adhisthapan"
+   }
+  ]
+ }
+}

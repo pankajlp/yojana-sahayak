@@ -1,0 +1,11 @@
+# secrets and local state: never upload
+bot/.env
+bot/bot.db
+*.db-journal
+__pycache__/
+.DS_Store
+# raw myScheme downloads (re-creatable with the collector; not needed by the bot)
+collector/raw/
+# deployment notes (account IDs, host) and the deployed privacy page (personal contact): kept local
+HANDOFF.md
+privacy.html

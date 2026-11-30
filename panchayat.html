@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>पंचायत का हिसाब</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Page-specific additions on top of the web app's tokens (styles.css). */
+    :root { --bar: #d9e7df; --bar-fill: var(--accent); --pill-ongoing: #fff1d6; --pill-done: var(--ok-bg); --pill-wait: #eef0f2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bar: #24302a; --pill-ongoing: #3a2f17; --pill-wait: #262b31; }
+    }
+    .lead { color: var(--muted); margin: -.4rem 0 1rem; }
+    .years { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .year h3 { margin: 0 0 .5rem; font-size: 1.05rem; }
+    .kv { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; font-size: .95rem; font-variant-numeric: tabular-nums; }
+    .kv .big { font-weight: 700; }
+    .bar { height: 10px; background: var(--bar); border-radius: 99px; overflow: hidden; margin: .6rem 0 .2rem; }
+    .bar > span { display: block; height: 100%; background: var(--bar-fill); }
+    .small { font-size: .82rem; color: var(--muted); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: .5rem 0 1rem; }
+    .chip { font: inherit; font-size: .9rem; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; min-height: 40px; }
+    .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .work { display: grid; gap: 4px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .work .top { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; justify-content: space-between; }
+    .work .name { font-weight: 600; min-width: 0; }
+    .work .cost { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+    .pill { font-size: .78rem; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+    .pill.ongoing { background: var(--pill-ongoing); }
+    .pill.completed { background: var(--pill-done); }
+    .pill.not_started { background: var(--pill-wait); }
+    .desc { color: var(--muted); font-size: .92rem; overflow-wrap: anywhere; }
+    .count { color: var(--muted); font-size: .9rem; }
+    @media print { .filters, .search, .foot, .top-actions { display: none; } .card { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a href="index.html" class="brand">🤝 योजना सहायक – झारखंड</a>
+    <nav class="nav" aria-label="मेनू">
+      <a href="index.html">📋 योजनाएँ</a>
+      <a href="panchayat.html" aria-current="page">🏛️ पंचायत का हिसाब</a>
+      <a href="index.html#/about">ℹ️ जानकारी</a>
+    </nav>
+  </header>
+  <main id="app"><p class="muted">लोड हो रहा है…</p></main>
+  <footer class="foot">
+    <p>यह एक स्वतंत्र सहायता सेवा है, सरकारी नहीं। सारे आँकड़े सरकारी पोर्टल eGramSwaraj से हैं — ज़मीन पर देखकर मिलान करें, और फ़र्क़ दिखे तो ग्राम सभा में या RTI से पूछें।</p>
+    <p><a href="index.html#/about">जानकारी</a> · <a href="privacy.html">गोपनीयता नीति</a></p>
+  </footer>
+
+<script>
+(() => {
+  const $app = document.getElementById("app");
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const inr = (n) => {
+    n = Math.round(n || 0);
+    return Math.abs(n) >= 100000 ? `₹${(n / 100000).toFixed(2)} लाख` : "₹" + n.toLocaleString("en-IN");
+  };
+  const STATUS = { ongoing: "🔨 चल रहा", completed: "✅ पूरा", not_started: "⏳ पोर्टल पर अपडेट नहीं" };
+  const state = { year: "all", status: "all", q: "" };
+
+  // Spelling-tolerant match: "डुमडुमा" finds "Dumduma" (same idea as the WhatsApp bot).
+  const DEV = { "क":"k","ख":"k","ग":"g","घ":"g","च":"ch","छ":"ch","ज":"j","झ":"j","ट":"t","ठ":"t","ड":"d","ढ":"d","ण":"n","त":"t","थ":"t","द":"d","ध":"d","न":"n","प":"p","फ":"f","ब":"b","भ":"b","म":"m","य":"y","र":"r","ल":"l","व":"v","श":"s","ष":"s","स":"s","ह":"h","ड़":"r","ढ़":"r","ज़":"j","फ़":"f","अ":"a","आ":"a","इ":"i","ई":"i","उ":"u","ऊ":"u","ए":"e","ओ":"o","ं":"n","ँ":"n" };
+  const skel = (w) => [...w.toLowerCase()].map((c) => DEV[c] ?? c).join("").replace(/[^a-z]/g, "")
+    .replace(/ph/g, "f").replace(/z/g, "j").replace(/[wv]/g, "").replace(/(.)h/g, "$1").replace(/[aeiouy]/g, "").replace(/(.)\1+/g, "$1");
+
+  async function load() {
+    const lgd = (location.hash || "").slice(1);
+    if (!/^\d+$/.test(lgd)) return showIndex();
+    let p;
+    try { p = await (await fetch(`data/panchayat/${lgd}.json`)).json(); }
+    catch { $app.innerHTML = `<p class="note">इस पंचायत का हिसाब अभी उपलब्ध नहीं है।</p>`; return; }
+    document.title = `${p.name} पंचायत का हिसाब`;
+    render(p);
+  }
+
+  async function showIndex() {
+    let list = [];
+    try { list = await (await fetch("data/panchayat/index.json")).json(); } catch {}
+    document.title = "पंचायत का हिसाब";
+    if (!list.length) { $app.innerHTML = `<h1>पंचायत चुनें</h1><p class="muted">अभी कोई पंचायत नहीं जुड़ी है।</p>`; return; }
+    const sum = (xs, k) => xs.reduce((a, x) => a + (x[k] || 0), 0);
+    const fy = list.map((x) => x.fy).filter(Boolean).sort().pop();
+    const districts = {};
+    list.forEach((x) => ((districts[x.district] ||= []).push(x)));
+    const totals = Object.entries(districts).map(([d, xs]) => `<div class="card year">
+        <h3>${esc(d)} ज़िला</h3>
+        <div class="kv">
+          <span>पंचायतें</span><span>${xs.length}</span>
+          ${fy ? `<span>${esc(fy)} में मिला</span><span>${inr(sum(xs, "received"))}</span>
+          <span>ख़र्च हुआ</span><span>${inr(sum(xs, "spent"))}</span>
+          <span class="big">बचा है</span><span class="big">${inr(sum(xs, "unspent"))}</span>
+          <span>मंज़ूर काम</span><span>${sum(xs, "works").toLocaleString("en-IN")}</span>` : ""}
+        </div></div>`).join("");
+    $app.innerHTML = `<h1>🏛️ पंचायत का हिसाब</h1>
+      <p class="lead">${list.length} पंचायतें · 15वें वित्त आयोग का पैसा और मंज़ूर काम, सरकारी पोर्टल eGramSwaraj के अनुसार</p>
+      ${fy ? `<h2>💰 ज़िले का कुल (${esc(fy)})</h2><div class="years">${totals}</div>
+      <p class="small">“ख़र्च” में पिछले साल का बचा पैसा भी शामिल हो सकता है, इसलिए यह “मिला” से ज़्यादा हो सकता है।</p>` : ""}
+      <h2>🔎 अपनी पंचायत चुनें</h2>
+      <input id="pq" class="search" type="search" placeholder="पंचायत या प्रखंड का नाम (जैसे: सेवाटांड, Barhi)">
+      <div id="plist"></div>`;
+    const line = (x) => x.works === undefined ? "" : `<span class="small" style="display:block">${x.works} काम${x.ongoing ? ` · ${x.ongoing} चल रहे` : ""} · बचा ${inr(x.unspent)}</span>`;
+    const draw = (q) => {
+      const words = q.split(/\s+/).map(skel).filter((w) => w.length >= 2);
+      const shown = list.filter((x) => !words.length || words.every((k) => skel(x.name).includes(k) || skel(x.block).includes(k)));
+      const groups = {};
+      shown.forEach((x) => ((groups[`${x.district} › ${x.block}`] ||= []).push(x)));
+      document.getElementById("plist").innerHTML = Object.entries(groups).map(([g, xs]) => `
+        <details class="card" ${words.length || Object.keys(groups).length <= 3 ? "open" : ""}>
+          <summary><strong>${esc(g)}</strong> <span class="small">(${xs.length} पंचायत${xs[0].works !== undefined ? ` · ${sum(xs, "works")} काम` : ""})</span></summary>
+          ${xs.map((x) => `<a class="btn block" href="#${x.lgd}">${esc(x.name)}${line(x)}</a>`).join("")}
+        </details>`).join("") || `<p class="muted">कोई पंचायत नहीं मिली।</p>`;
+    };
+    document.getElementById("pq").addEventListener("input", (e) => draw(e.target.value));
+    draw("");
+  }
+
+  function render(p) {
+    const years = Object.keys(p.money).sort().reverse();
+    const allWorks = Object.entries(p.works).flatMap(([y, ws]) => ws.map((w) => ({ ...w, year: y })));
+    const workYears = Object.keys(p.works).sort().reverse();
+
+    const money = years.map((fy) => {
+      const m = p.money[fy], total = m.opening + m.received, pct = total ? Math.round(100 * m.spent / total) : 0;
+      return `<div class="card year">
+        <h3>${esc(fy)}</h3>
+        <div class="kv">
+          <span>पिछले साल का बचा</span><span>${inr(m.opening)}</span>
+          <span>इस साल मिला</span><span>${inr(m.received)}</span>
+          <span>ख़र्च हुआ</span><span>${inr(m.spent)}</span>
+          <span class="big">बचा है</span><span class="big">${inr(m.unspent)}</span>
+        </div>
+        <div class="bar" role="img" aria-label="${pct}% ख़र्च"><span style="width:${Math.min(pct, 100)}%"></span></div>
+        <div class="small">${pct}% ख़र्च · पानी-सफ़ाई (बँधा) बचा ${inr(m.tied.unspent)} · बाक़ी बचा ${inr(m.untied.unspent)}</div>
+      </div>`;
+    }).join("");
+
+    $app.innerHTML = `
+      <p class="small"><a href="#">← सभी पंचायतें</a></p>
+      <h1>🏛️ ${esc(p.name)} पंचायत</h1>
+      <p class="lead">${esc(p.block)} प्रखंड, ${esc(p.district)} ज़िला · आँकड़े ${esc(p.fetchedAt.slice(0, 10))} को लिए गए</p>
+      <h2>💰 15वें वित्त आयोग का पैसा</h2>
+      <div class="years">${money}</div>
+      <p class="small">बँधा (tied) पैसा सिर्फ़ पीने के पानी और सफ़ाई पर ख़र्च हो सकता है; बाक़ी (untied) गाँव की किसी भी ज़रूरत पर।
+        <a href="${esc(p.sources.money)}" target="_blank" rel="noopener">स्रोत</a></p>
+
+      <h2>🛠️ मंज़ूर काम</h2>
+      <input id="q" class="search" type="search" placeholder="गाँव / टोला / काम खोजें (जैसे: डुमडुमा, नाली)">
+      <p class="small">ज़्यादातर पंचायतें पोर्टल पर काम की स्थिति अपडेट नहीं करतीं, इसलिए "पोर्टल पर अपडेट नहीं" का मतलब यह नहीं कि काम नहीं हुआ — ज़मीन पर देखें, ग्राम सभा में या RTI से पूछें।</p>
+      <div class="filters" id="filters"></div>
+      <div class="card"><p class="count" id="count"></p><div id="works"></div></div>
+      <p class="small"><a href="${esc(p.sources.works)}" target="_blank" rel="noopener">स्रोत: eGramSwaraj — Approved Plan Wise Activity Details</a></p>`;
+
+    const chip = (group, value, label) => `<button type="button" class="chip" data-g="${group}" data-v="${value}" aria-pressed="${state[group] === value}">${label}</button>`;
+    const filters = () => {
+      document.getElementById("filters").innerHTML =
+        chip("year", "all", "सभी वर्ष") + workYears.map((y) => chip("year", y, y)).join("") +
+        chip("status", "all", "सभी") + Object.entries(STATUS).map(([k, v]) => chip("status", k, v)).join("");
+      document.querySelectorAll(".chip").forEach((b) => (b.onclick = () => { state[b.dataset.g] = b.dataset.v; filters(); list(); }));
+    };
+    const list = () => {
+      const words = state.q.split(/[\s,]+/).map(skel).filter((w) => w.length >= 2);
+      const shown = allWorks.filter((w) =>
+        (state.year === "all" || w.year === state.year) && (state.status === "all" || w.status === state.status) &&
+        (!words.length || words.every((k) => `${w.name} ${w.description} ${w.location}`.split(/[\s,()/.-]+/).some((t) => skel(t).includes(k)))));
+      const sum = shown.reduce((a, w) => a + w.cost, 0);
+      document.getElementById("count").textContent = `${shown.length} काम · कुल स्वीकृत राशि ${inr(sum)}`;
+      document.getElementById("works").innerHTML = shown.map((w) => `
+        <div class="work">
+          <div class="top"><span class="name">${esc(w.name)}</span><span class="cost">${inr(w.cost)}</span></div>
+          <div><span class="pill ${w.status}">${STATUS[w.status]}</span> <span class="small">${esc(w.year)} · ${esc(w.category)} · कार्य संख्या ${w.id}</span></div>
+          <div class="desc">${esc(w.description || w.location)}</div>
+        </div>`).join("") || `<p class="muted">कोई काम नहीं मिला।</p>`;
+    };
+    document.getElementById("q").addEventListener("input", (e) => { state.q = e.target.value; list(); });
+    filters();
+    list();
+  }
+
+  window.addEventListener("hashchange", load);
+  load();
+})();
+</script>
+</body>
+</html>

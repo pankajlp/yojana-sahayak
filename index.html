@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yojana Sahayak</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a href="#/" class="brand">🤝 <span data-t="appName"></span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#/" data-nav="home" data-t="navSchemes"></a>
+      <a href="panchayat.html" data-t="navPanchayat"></a>
+      <a href="#/about" data-nav="about" data-t="navAbout"></a>
+    </nav>
+    <button id="langBtn" class="lang" type="button">English</button>
+  </header>
+  <main id="app"></main>
+  <footer class="foot">
+    <p data-t="disclaimer"></p>
+    <a href="#/support" data-t="supportLink"></a> · <a href="#/about" data-t="navAbout"></a> · <a href="privacy.html" data-t="privacy"></a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="config.js"></script>
+  <script src="data/schemes.js"></script>
+  <script src="data/myscheme.js" onerror="window.MYSCHEME = []"></script>
+  <script src="app.js"></script>
+</body>
+</html>
